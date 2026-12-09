@@ -1,0 +1,7 @@
+# Raw source photos (kept local, never published)
+fotos/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini

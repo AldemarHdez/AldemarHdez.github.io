@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aldemar Hernández — AI Engineering Lead &amp; Architect</title>
+  <meta name="description" content="Aldemar Hernández — AI Engineering Lead &amp; Architect. Independent B2B consulting for production agentic LLM systems, deterministic guardrails, EU AI Act governance, and token cost engineering. Madrid (CET), remote EU &amp; US." />
+  <meta name="theme-color" content="#0A0B0C" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://aldemarhdez.github.io/" />
+  <meta property="og:title" content="Aldemar Hernández — AI Engineering Lead &amp; Architect" />
+  <meta property="og:description" content="Independent B2B consulting for production agentic LLM systems, deterministic guardrails, EU AI Act governance, and token cost engineering." />
+  <meta property="og:image" content="https://aldemarhdez.github.io/assets/portrait-editorial.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23090a0b' stroke='%23d4ff00' stroke-width='3'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23d4ff00' font-family='sans-serif' font-weight='700' font-size='26'%3EAH%3C/text%3E%3C/svg%3E" />
+
+  <!-- Fonts: Space Grotesk (monumental architectural display), Inter (clean editorial sans), JetBrains Mono (technical indices) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle architectural background grid & film grain -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-grain" aria-hidden="true"></div>
+
+  <!-- =====================================================================
+       SECTION 01: MINIMAL CINEMATIC EDITORIAL HERO (Refs 1 & 2)
+       ===================================================================== -->
+  <header class="hero" id="top">
+    <!-- Atmospheric split-tone studio lighting -->
+    <div class="hero__atmosphere" aria-hidden="true">
+      <div class="hero__glow hero__glow--cool"></div>
+      <div class="hero__glow hero__glow--warm"></div>
+      <div class="hero__stripes"></div>
+    </div>
+
+    <!-- Ultra-clean single-row navigation -->
+    <nav class="nav" aria-label="Primary navigation">
+      <a href="#top" class="nav__logo">
+        <strong class="nav__name">Aldemar Hernández</strong>
+        <span class="nav__status">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span data-i18n="nav.status">Madrid · B2B Remote</span>
+        </span>
+      </a>
+
+      <div class="nav__actions">
+        <div class="nav__links" role="list">
+          <a href="#clarity" data-i18n="nav.approach">Approach</a>
+          <a href="#services" data-i18n="nav.services">Services</a>
+          <a href="#track-record" data-i18n="nav.work">Track Record</a>
+          <a href="#contact" data-i18n="nav.contact">Contact</a>
+        </div>
+
+        <button type="button" class="lang-toggle" id="langToggle" aria-label="Switch language">
+          <span class="lang-toggle__opt is-active" data-lang-opt="en">EN</span>
+          <span class="lang-toggle__sep">/</span>
+          <span class="lang-toggle__opt" data-lang-opt="es">ES</span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Main Hero Stage: Big Portrait Front & Center + Layered Monumental Type -->
+    <div class="hero__stage">
+      <!-- LAYER 1: Giant Champagne-Gold Word BEHIND the top of the head -->
+      <div class="hero__word-back" id="parallaxBack" aria-hidden="true">
+        <span data-i18n="hero.wordBack">AGENTIC</span>
+      </div>
+
+      <!-- LAYER 2: Large, Unobstructed Studio Portrait Cutout -->
+      <div class="hero__portrait-wrap">
+        <img
+          src="assets/portrait-hero-cutout.png"
+          alt="Aldemar Hernández — AI Engineering Lead and Architect"
+          class="hero__portrait"
+          id="heroPortrait"
+          onerror="this.onerror=null; this.src='assets/portrait-hero.jpg'; this.classList.add('is-fallback');"
+        />
+      </div>
+
+      <!-- LAYER 3: Clean White Monumental Word LOW across the sweater/chest -->
+      <div class="hero__word-front" id="parallaxFront">
+        <h1 class="hero__title">
+          <span class="sr-only">Aldemar Hernández — </span>
+          <span class="hero__title-main" data-i18n="hero.wordFront">ARCHITECT</span>
+        </h1>
+      </div>
+
+      <!-- Bottom-Left: Minimal 2-line Positioning -->
+      <div class="hero__corner hero__corner--left">
+        <p class="hero__tagline" data-i18n="hero.bio">
+          AI Engineering Lead &amp; Architect.<br />
+          Production agentic systems, guardrails &amp; token cost engineering.
+        </p>
+      </div>
+
+      <!-- Bottom-Right: Single Primary CTA + Subtle Scroll Link -->
+      <div class="hero__corner hero__corner--right">
+        <a href="#contact" class="pill-btn pill-btn--accent">
+          <span data-i18n="hero.ctaPrimary">Book a Call</span>
+          <span class="pill-btn__circle" aria-hidden="true">↗</span>
+        </a>
+        <a href="#services" class="hero__scroll-link">
+          <span data-i18n="hero.ctaSecondary">Explore Services</span>
+          <span aria-hidden="true">↓</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =====================================================================
+         SECTION 02: SPLIT-REALITY "CHAOS -> CLARITY" (Direct Homage to Ref 3)
+         ===================================================================== -->
+    <section class="clarity section" id="clarity">
+      <div class="container">
+        <div class="clarity__frame reveal">
+          <!-- Left photographic canvas + architectural backdrop -->
+          <div class="clarity__visual">
+            <img
+              src="assets/portrait-editorial.jpg"
+              alt="Aldemar Hernández designing production AI architectures"
+              class="clarity__photo"
+            />
+            <div class="clarity__photo-overlay" aria-hidden="true"></div>
+
+            <!-- Vertical Acid-Lime Laser Axis Line & Focal Node (Ref 3 signature) -->
+            <div class="clarity__axis" aria-hidden="true">
+              <span class="clarity__axis-dot"></span>
+            </div>
+
+            <!-- Left Bottom Editorial Statement -->
+            <div class="clarity__statement">
+              <span class="mono-tag" data-i18n="clarity.tag">BROCHURE 01 / FAILURE-MODE ENGINEERING</span>
+              <h2 class="clarity__headline" data-i18n="clarity.headline">
+                MAKE AI SAFE<br />FOR PRODUCTION.
+              </h2>
+              <p class="clarity__subhead" data-i18n="clarity.subhead">
+                Ten years of accountability for industrial equipment that fails expensively is why I design for failure modes first — translating directly into deterministic guardrails for non-deterministic LLM systems.
+              </p>
+              <div class="clarity__cta-row">
+                <a href="#contact" class="rect-btn rect-btn--accent">
+                  <span data-i18n="clarity.cta">START AN ENGAGEMENT</span>
+                  <span aria-hidden="true">→</span>
+                </a>
+                <button type="button" class="rect-btn rect-btn--ghost" id="printBrochureBtn">
+                  <span data-i18n="clarity.print">SAVE BROCHURE PDF</span>
+                  <span aria-hidden="true">↓</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: 4 Structured Architectural Pillar Cards with Precision SVGs -->
+          <div class="clarity__pillars">
+            <!-- Pillar 01 -->
+            <article class="pillar-card">
+              <div class="pillar-card__copy">
+                <span class="pillar-card__kicker" data-i18n="pillars.p1.kicker">01 / AGENT GOVERNANCE</span>
+                <h3 class="pillar-card__title" data-i18n="pillars.p1.title">GATED EXECUTION</h3>
+                <p class="pillar-card__desc" data-i18n="pillars.p1.desc">
+                  Schema-validated plans, pre-execution checks, and an explicit warrant recorded for every automated action before touching production.
+                </p>
+              </div>
+              <div class="pillar-card__diagram" aria-hidden="true">
+                <svg viewBox="0 0 88 88" fill="none">
+                  <circle cx="44" cy="44" r="34" stroke="rgba(255,255,255,0.14)" stroke-width="1" />
+                  <circle cx="44" cy="44" r="22" stroke="rgba(212,255,0,0.35)" stroke-width="1" stroke-dasharray="3 3" />
+                  <circle cx="44" cy="44" r="10" stroke="#D4FF00" stroke-width="1.2" />
+                  <circle cx="44" cy="44" r="3" fill="#D4FF00" />
+                  <line x1="44" y1="4" x2="44" y2="18" stroke="rgba(212,255,0,0.5)" stroke-width="1" />
+                  <line x1="44" y1="70" x2="44" y2="84" stroke="rgba(212,255,0,0.5)" stroke-width="1" />
+                </svg>
+              </div>
+            </article>
+
+            <!-- Pillar 02 -->
+            <article class="pillar-card">
+              <div class="pillar-card__copy">
+                <span class="pillar-card__kicker" data-i18n="pillars.p2.kicker">02 / COMPLIANCE &amp; EVIDENCE</span>
+                <h3 class="pillar-card__title" data-i18n="pillars.p2.title">EU AI ACT READY</h3>
+                <p class="pillar-card__desc" data-i18n="pillars.p2.desc">
+                  Five-layer compliance-evidence architectures for regulated operations, enforcing deterministic acceptance criteria over probabilistic models.
+                </p>
+              </div>
+              <div class="pillar-card__diagram" aria-hidden="true">
+                <svg viewBox="0 0 88 88" fill="none">
+                  <rect x="14" y="14" width="60" height="10" rx="1" stroke="rgba(255,255,255,0.18)" stroke-width="1" />
+                  <rect x="14" y="29" width="60" height="10" rx="1" stroke="rgba(255,255,255,0.28)" stroke-width="1" />
+                  <rect x="14" y="44" width="60" height="10" rx="1" stroke="rgba(212,255,0,0.45)" stroke-width="1" />
+                  <rect x="14" y="59" width="60" height="10" rx="1" stroke="#D4FF00" stroke-width="1.2" fill="rgba(212,255,0,0.08)" />
+                  <circle cx="64" cy="64" r="2.2" fill="#D4FF00" />
+                </svg>
+              </div>
+            </article>
+
+            <!-- Pillar 03 -->
+            <article class="pillar-card">
+              <div class="pillar-card__copy">
+                <span class="pillar-card__kicker" data-i18n="pillars.p3.kicker">03 / CONTRACT-FIRST DELIVERY</span>
+                <h3 class="pillar-card__title" data-i18n="pillars.p3.title">SPEC-DRIVEN</h3>
+                <p class="pillar-card__desc" data-i18n="pillars.p3.desc">
+                  Architecture Decision Records, signed API contracts, characterization tests, and automated agent evaluations embedded inside CI/CD.
+                </p>
+              </div>
+              <div class="pillar-card__diagram" aria-hidden="true">
+                <svg viewBox="0 0 88 88" fill="none">
+                  <line x1="12" y1="44" x2="76" y2="44" stroke="rgba(255,255,255,0.2)" stroke-width="1" />
+                  <line x1="44" y1="12" x2="44" y2="76" stroke="rgba(255,255,255,0.2)" stroke-width="1" />
+                  <rect x="24" y="24" width="40" height="40" stroke="rgba(212,255,0,0.4)" stroke-width="1" />
+                  <path d="M24 64 L44 44 L64 24" stroke="#D4FF00" stroke-width="1.2" />
+                  <circle cx="44" cy="44" r="3" fill="#D4FF00" />
+                </svg>
+              </div>
+            </article>
+
+            <!-- Pillar 04 -->
+            <article class="pillar-card">
+              <div class="pillar-card__copy">
+                <span class="pillar-card__kicker" data-i18n="pillars.p4.kicker">04 / TOKEN ECONOMICS</span>
+                <h3 class="pillar-card__title" data-i18n="pillars.p4.title">COST CONTROL</h3>
+                <p class="pillar-card__desc" data-i18n="pillars.p4.desc">
+                  Model-stack restructuring, caching, and Gated Downshift execution — cutting recurring token bills ~4× while preserving task reliability.
+                </p>
+              </div>
+              <div class="pillar-card__diagram" aria-hidden="true">
+                <svg viewBox="0 0 88 88" fill="none">
+                  <line x1="14" y1="70" x2="74" y2="70" stroke="rgba(255,255,255,0.2)" stroke-width="1" />
+                  <line x1="14" y1="18" x2="14" y2="70" stroke="rgba(255,255,255,0.2)" stroke-width="1" />
+                  <polyline points="16,28 32,32 46,48 60,58 72,62" stroke="#D4FF00" stroke-width="1.5" fill="none" />
+                  <polyline points="16,24 36,24 54,23 72,22" stroke="rgba(232,217,192,0.55)" stroke-width="1" stroke-dasharray="3 3" fill="none" />
+                  <circle cx="72" cy="62" r="3" fill="#D4FF00" />
+                </svg>
+              </div>
+            </article>
+          </div>
+
+          <div class="clarity__bottom-ticker">
+            <span data-i18n="clarity.bottomTicker">CONTRACT-FIRST ARCHITECTURE &nbsp;•&nbsp; DETERMINISTIC GUARDRAILS &nbsp;•&nbsp; MEASURABLE TOKEN ECONOMICS &nbsp;•&nbsp; PRODUCTION OWNERSHIP</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 03: B2B SERVICES BROCHURE (Persona Natural / Independent)
+         ===================================================================== -->
+    <section class="services section" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-head__left">
+            <span class="mono-tag" data-i18n="services.tag">BROCHURE 02 / INDEPENDENT B2B SERVICES</span>
+            <h2 class="section-title" data-i18n="services.title">
+              How I work with<br /><span class="text-champagne">engineering leaders.</span>
+            </h2>
+          </div>
+          <p class="section-head__desc" data-i18n="services.subtitle">
+            I engage directly as an independent B2B specialist (persona natural) — no agency layers, no junior handoffs. Every engagement ships signed architecture artifacts, measurable evaluation gates, and production-grade code your team owns.
+          </p>
+        </div>
+
+        <div class="services__grid">
+          <!-- Service 01 -->
+          <article class="service-card reveal">
+            <div class="service-card__top">
+              <span class="service-card__num">01</span>
+              <span class="service-card__badge" data-i18n="services.s1.badge">ARCHITECTURE &amp; BUILD</span>
+            </div>
+            <h3 class="service-card__title" data-i18n="services.s1.title">Production Agentic LLM Systems</h3>
+            <p class="service-card__desc" data-i18n="services.s1.desc">
+              Design and hands-on engineering of multi-agent workflows, multi-tenant RAG, MCP/A2A tool ecosystems, and event-driven Python/FastAPI backends on AWS or GCP.
+            </p>
+            <ul class="service-card__list">
+              <li data-i18n="services.s1.b1">Multi-agent orchestration (Anthropic API, LangGraph, MCP, A2A)</li>
+              <li data-i18n="services.s1.b2">Multi-tenant isolation, Kafka/Trino data grounding &amp; vector search</li>
+              <li data-i18n="services.s1.b3">Sandboxed validation and automated evaluations in CI/CD</li>
+            </ul>
+            <div class="service-card__foot">
+              <span class="service-card__format" data-i18n="services.s1.format">Sprint or Lead Build · 4–12 weeks</span>
+              <a href="#contact" class="service-card__link" data-i18n="services.inquire">Inquire ↗</a>
+            </div>
+          </article>
+
+          <!-- Service 02 -->
+          <article class="service-card reveal">
+            <div class="service-card__top">
+              <span class="service-card__num">02</span>
+              <span class="service-card__badge" data-i18n="services.s2.badge">GOVERNANCE &amp; SAFETY</span>
+            </div>
+            <h3 class="service-card__title" data-i18n="services.s2.title">AI Guardrails &amp; EU AI Act Architecture</h3>
+            <p class="service-card__desc" data-i18n="services.s2.desc">
+              Harden probabilistic LLM agents for regulated industries with deterministic policy gates, PII redaction, auditable action warrants, and compliance-evidence mapping.
+            </p>
+            <ul class="service-card__list">
+              <li data-i18n="services.s2.b1">Schema-validated execution plans &amp; pre-execution policy gates (OPA)</li>
+              <li data-i18n="services.s2.b2">Cross-vendor gateway control planes (Portkey, APISIX, OpenBao)</li>
+              <li data-i18n="services.s2.b3">5-layer compliance-evidence architecture mapped to EU AI Act</li>
+            </ul>
+            <div class="service-card__foot">
+              <span class="service-card__format" data-i18n="services.s2.format">Audit &amp; Hardening · 3–6 weeks</span>
+              <a href="#contact" class="service-card__link" data-i18n="services.inquire">Inquire ↗</a>
+            </div>
+          </article>
+
+          <!-- Service 03 -->
+          <article class="service-card reveal">
+            <div class="service-card__top">
+              <span class="service-card__num">03</span>
+              <span class="service-card__badge" data-i18n="services.s3.badge">UNIT ECONOMICS</span>
+            </div>
+            <h3 class="service-card__title" data-i18n="services.s3.title">LLM Token Economics &amp; Cost Engineering</h3>
+            <p class="service-card__desc" data-i18n="services.s3.desc">
+              Turn runaway monthly inference bills into predictable unit economics without degrading accuracy, using model-stack restructuring, caching, and Gated Downshift.
+            </p>
+            <ul class="service-card__list">
+              <li data-i18n="services.s3.b1">Workload telemetry &amp; cost attribution across 100M+ token/mo stacks</li>
+              <li data-i18n="services.s3.b2">Gated Downshift: frontier models plan, contract-gated small models execute</li>
+              <li data-i18n="services.s3.b3">Regression-proof evaluation benchmarks verifying task success rate</li>
+            </ul>
+            <div class="service-card__foot">
+              <span class="service-card__format" data-i18n="services.s3.format">Optimization Sprint · 2–4 weeks</span>
+              <a href="#contact" class="service-card__link" data-i18n="services.inquire">Inquire ↗</a>
+            </div>
+          </article>
+
+          <!-- Service 04 -->
+          <article class="service-card reveal">
+            <div class="service-card__top">
+              <span class="service-card__num">04</span>
+              <span class="service-card__badge" data-i18n="services.s4.badge">EXECUTIVE ADVISORY</span>
+            </div>
+            <h3 class="service-card__title" data-i18n="services.s4.title">Fractional Head of AI &amp; Spec-Driven Delivery</h3>
+            <p class="service-card__desc" data-i18n="services.s4.desc">
+              Build your AI engineering function from zero or elevate an existing team with ADRs, contract-first delivery pipelines, LLMOps standards, and AI-augmented legacy QA.
+            </p>
+            <ul class="service-card__list">
+              <li data-i18n="services.s4.b1">Architecture ownership &amp; executive technical sparring for CTOs / VPs</li>
+              <li data-i18n="services.s4.b2">Spec → signed API contract → parallel backend/frontend workflows</li>
+              <li data-i18n="services.s4.b3">AI-augmented characterization tests pinning legacy monolith behaviour</li>
+            </ul>
+            <div class="service-card__foot">
+              <span class="service-card__format" data-i18n="services.s4.format">Monthly B2B Retainer · Part-Time</span>
+              <a href="#contact" class="service-card__link" data-i18n="services.inquire">Inquire ↗</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Compact Engagement Process Strip -->
+        <div class="process-bar reveal">
+          <div class="process-bar__item">
+            <span class="process-bar__step">STEP 01</span>
+            <strong data-i18n="process.p1.title">Technical Diagnostic</strong>
+            <p data-i18n="process.p1.desc">30-minute call to map failure modes, constraints, and measurable success criteria.</p>
+          </div>
+          <div class="process-bar__item">
+            <span class="process-bar__step">STEP 02</span>
+            <strong data-i18n="process.p2.title">ADR &amp; Contract Blueprint</strong>
+            <p data-i18n="process.p2.desc">Written architecture decisions, signed API contracts, and explicit risk/cost boundaries.</p>
+          </div>
+          <div class="process-bar__item">
+            <span class="process-bar__step">STEP 03</span>
+            <strong data-i18n="process.p3.title">Gated Production Delivery</strong>
+            <p data-i18n="process.p3.desc">Sandboxed builds, automated evals in CI/CD, and clean handover to your engineers.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 04: SELECTED TRACK RECORD, OPEN SOURCE & CREDENTIALS
+         ===================================================================== -->
+    <section class="track section" id="track-record">
+      <div class="container">
+        <!-- Monochrome Organization Trust Ribbon -->
+        <div class="org-strip reveal" aria-label="Organizations worked with">
+          <span class="org-strip__label" data-i18n="track.ribbonLabel">SELECTED EXPERIENCE ACROSS</span>
+          <div class="org-strip__list">
+            <span>INK INNOVATION</span>
+            <span>ALLIE SYSTEMS</span>
+            <span>10PEARLS / OIGA</span>
+            <span>GLOBANT</span>
+            <span>RAPPI</span>
+            <span>TERNIUM</span>
+            <span>IUSH · ITM</span>
+          </div>
+        </div>
+
+        <div class="section-head reveal">
+          <div class="section-head__left">
+            <span class="mono-tag" data-i18n="track.tag">BROCHURE 03 / PROVEN PRODUCTION IMPACT</span>
+            <h2 class="section-title" data-i18n="track.title">
+              Systems shipped in<br /><span class="text-champagne">regulated &amp; high-scale domains.</span>
+            </h2>
+          </div>
+          <p class="section-head__desc" data-i18n="track.subtitle">
+            Every claim below comes directly from production systems built and owned across aviation, industrial IoT, enterprise SaaS, fintech, and logistics.
+          </p>
+        </div>
+
+        <!-- 4 Proof / Case Dossier Cards -->
+        <div class="cases__grid">
+          <!-- Case 1 -->
+          <article class="case-card case-card--featured reveal">
+            <div class="case-card__meta">
+              <span class="case-card__period">DEC 2024 — DEC 2026</span>
+              <span class="case-card__org">INK INNOVATION · SPAIN (REMOTE)</span>
+            </div>
+            <h3 class="case-card__title" data-i18n="cases.c1.title">Head of AI — Enterprise Agent Platform, Aviation Governance &amp; 4× Cost Reduction</h3>
+            <p class="case-card__summary" data-i18n="cases.c1.summary">
+              Built the AI engineering function from scratch and owned platform architecture across the enterprise portfolio in a regulated airline-operations setting.
+            </p>
+            <div class="case-card__metrics">
+              <div class="mini-stat">
+                <strong>4×</strong>
+                <span data-i18n="cases.c1.m1">Token spend reduction across 100M+ monthly tokens</span>
+              </div>
+              <div class="mini-stat">
+                <strong>5-Layer</strong>
+                <span data-i18n="cases.c1.m2">EU AI Act compliance-evidence architecture</span>
+              </div>
+              <div class="mini-stat">
+                <strong>14+ ADRs</strong>
+                <span data-i18n="cases.c1.m3">Multi-tenant AWS departure control platform</span>
+              </div>
+              <div class="mini-stat">
+                <strong>5,300</strong>
+                <span data-i18n="cases.c1.m4">Legacy monolith modules covered by AI QA strategy</span>
+              </div>
+            </div>
+            <div class="case-card__tags">
+              <span>Agent Governance</span>
+              <span>4 Voice Platforms Control Plane</span>
+              <span>Hexagonal / DDD</span>
+              <span>Contract-First</span>
+            </div>
+          </article>
+
+          <!-- Case 2 -->
+          <article class="case-card reveal">
+            <div class="case-card__meta">
+              <span class="case-card__period">JUN 2024 — DEC 2024</span>
+              <span class="case-card__org">ALLIE SYSTEMS · MEXICO (REMOTE)</span>
+            </div>
+            <h3 class="case-card__title" data-i18n="cases.c2.title">Senior ML Engineer — Live Industrial Plant Multi-Agent Assistant</h3>
+            <p class="case-card__summary" data-i18n="cases.c2.summary">
+              Co-built a LangGraph multi-agent assistant answering factory-floor questions over live Kafka (Avro/Schema Registry) &amp; Trino streams, plus deterministic charting, LLMOps release evals, 75%-reliability downtime forecasting (XGBoost/LSTM), and multi-tenant AWS Bedrock RAG.
+            </p>
+            <div class="case-card__tags">
+              <span>LangGraph</span>
+              <span>Kafka + Trino</span>
+              <span>AWS Bedrock</span>
+              <span>Kedro / MLflow</span>
+            </div>
+          </article>
+
+          <!-- Case 3 -->
+          <article class="case-card reveal">
+            <div class="case-card__meta">
+              <span class="case-card__period">JUL 2020 — JUN 2024</span>
+              <span class="case-card__org">OIGA TECHNOLOGIES / 10PEARLS</span>
+            </div>
+            <h3 class="case-card__title" data-i18n="cases.c3.title">Chief Data Scientist — 20-Person AI Practice &amp; Kubeflow Platform</h3>
+            <p class="case-card__summary" data-i18n="cases.c3.summary">
+              Led nearly 20 people across 6 concurrent projects at peak. Architected the organization's Kubeflow Pipelines platform on Kubernetes, shipped FastAPI + Dapr event-driven recommendation services, Milvus vector search, facial biometric verification, and C++/Python neural character animation.
+            </p>
+            <div class="case-card__tags">
+              <span>20-Person Leadership</span>
+              <span>Kubeflow / K8s</span>
+              <span>FastAPI + Dapr</span>
+              <span>Milvus &amp; CV</span>
+            </div>
+          </article>
+
+          <!-- Case 4: Open Source + Prior Foundations -->
+          <article class="case-card case-card--oss reveal">
+            <div class="case-card__meta">
+              <span class="case-card__period">OPEN SOURCE &amp; METHODOLOGY</span>
+              <span class="case-card__org">GITHUB.COM/ALDEMARHDEZ</span>
+            </div>
+            <h3 class="case-card__title" data-i18n="cases.c4.title">Gated Downshift — Cost-Safe Agent Execution Reference</h3>
+            <p class="case-card__summary" data-i18n="cases.c4.summary">
+              Published open-source methodology and reference implementation where expensive reasoning models produce structured plans that must clear a deterministic contract gate before cheaper models execute them.
+            </p>
+            <div class="case-card__oss-link">
+              <a href="https://github.com/AldemarHdez/gated-downshift" target="_blank" rel="noopener" class="pill-btn pill-btn--glass">
+                <span>github.com/AldemarHdez/gated-downshift</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Prior Foundations + Credentials + Daily Stack Blueprint -->
+        <div class="credentials-grid reveal">
+          <div class="cred-box">
+            <span class="mono-tag" data-i18n="cred.stackTag">DAILY PRODUCTION STACK</span>
+            <dl class="stack-dl">
+              <div>
+                <dt data-i18n="cred.s1">Agentic AI</dt>
+                <dd>Anthropic API, MCP, A2A, LangGraph, Multi-tenant RAG, LLMOps, Agent Evals</dd>
+              </div>
+              <div>
+                <dt data-i18n="cred.s2">Guardrails</dt>
+                <dd>Schema-validated plans, OPA, Portkey Gateway, APISIX, OpenBao, PII Redaction</dd>
+              </div>
+              <div>
+                <dt data-i18n="cred.s3">Backend &amp; Cloud</dt>
+                <dd>Python (Expert), FastAPI, Pydantic, Hexagonal/DDD, CQRS, AWS, GCP, Kafka, Dapr, K8s</dd>
+              </div>
+              <div>
+                <dt data-i18n="cred.s4">Data &amp; ML</dt>
+                <dd>Neo4j, PostgreSQL, Trino, pgvector, Milvus, Redis, PyTorch, XGBoost, Prophet, OpenCV</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="cred-box">
+            <span class="mono-tag" data-i18n="cred.bgTag">INDUSTRIAL &amp; ACADEMIC FOUNDATION</span>
+            <ul class="timeline-mini">
+              <li>
+                <span class="tl-year">2018–2020</span>
+                <span class="tl-text" data-i18n="cred.t1"><strong>Senior Data Scientist</strong> — Globant (real-estate &amp; healthcare AI) &amp; Rappi (FastAPI ETA, demand forecasting, fraud detection).</span>
+              </li>
+              <li>
+                <span class="tl-year">2017–2019</span>
+                <span class="tl-text" data-i18n="cred.t2"><strong>University Lecturer</strong> — IUSH, ITM &amp; Politécnico Jaime Isaza Cadavid (AI, IoT &amp; software engineering).</span>
+              </li>
+              <li>
+                <span class="tl-year">2007–2017</span>
+                <span class="tl-text" data-i18n="cred.t3"><strong>Industrial Reliability Leadership</strong> — Maintenance Director (Aceros Industriales), Electrical GMB Leader (Ternium), Mechanical Coordinator (MYM).</span>
+              </li>
+              <li>
+                <span class="tl-year">M.Sc. / B.Eng.</span>
+                <span class="tl-text" data-i18n="cred.t4"><strong>M.Sc. Automation &amp; Industrial Control</strong> (ITM, 2015) · B.Eng. Electromechanical Engineering (2010) · Published papers on Adaptive Fuzzy Petri Nets &amp; Neural Networks.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 05: EXECUTIVE CLOSING & DIRECT B2B CONTACT
+         ===================================================================== -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="contact__panel reveal">
+          <div class="contact__glow" aria-hidden="true"></div>
+
+          <div class="contact__top">
+            <span class="mono-tag" data-i18n="contact.tag">BROCHURE 04 / DIRECT B2B CONTACT</span>
+            <span class="contact__avail">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span data-i18n="contact.avail">OPEN FOR Q1/Q2 B2B ENGAGEMENTS</span>
+            </span>
+          </div>
+
+          <h2 class="contact__headline" data-i18n="contact.headline">
+            Need an AI system that<br />actually holds up in <span class="text-accent">production?</span>
+          </h2>
+
+          <p class="contact__sub" data-i18n="contact.sub">
+            Reach out directly — no intermediaries. Tell me what you are shipping, where it is failing or costing too much, and we will map a concrete architectural path.
+          </p>
+
+          <div class="contact__actions">
+            <a href="mailto:aldemarhernandezg@gmail.com?subject=B2B%20AI%20Architecture%20Inquiry" class="pill-btn pill-btn--accent">
+              <span>aldemarhernandezg@gmail.com</span>
+              <span class="pill-btn__circle" aria-hidden="true">↗</span>
+            </a>
+
+            <button type="button" class="pill-btn pill-btn--glass" id="copyEmailBtn" data-email="aldemarhernandezg@gmail.com">
+              <span data-i18n="contact.copyEmail">Copy Email</span>
+            </button>
+
+            <a href="https://wa.me/34624336854" target="_blank" rel="noopener" class="pill-btn pill-btn--glass">
+              <span>WhatsApp · +34 624 336 854</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+
+          <div class="contact__grid">
+            <div class="contact__meta-item">
+              <span class="contact__meta-label" data-i18n="contact.l1">CONTRACTING MODE</span>
+              <span class="contact__meta-val" data-i18n="contact.v1">Independent B2B Contractor (Persona Natural) · Outside Spain</span>
+            </div>
+            <div class="contact__meta-item">
+              <span class="contact__meta-label" data-i18n="contact.l2">LOCATION &amp; TIMEZONE</span>
+              <span class="contact__meta-val" data-i18n="contact.v2">Madrid, Spain (CET) · Remote EU &amp; US Overlap</span>
+            </div>
+            <div class="contact__meta-item">
+              <span class="contact__meta-label" data-i18n="contact.l3">LANGUAGES</span>
+              <span class="contact__meta-val" data-i18n="contact.v3">Spanish (Native) · English (Fluent)</span>
+            </div>
+            <div class="contact__meta-item">
+              <span class="contact__meta-label" data-i18n="contact.l4">PROFILES &amp; DOSSIER</span>
+              <span class="contact__meta-links">
+                <a href="https://www.linkedin.com/in/aldemar-hern%C3%A1ndez" target="_blank" rel="noopener">LinkedIn ↗</a>
+                <a href="https://github.com/AldemarHdez" target="_blank" rel="noopener">GitHub ↗</a>
+                <a href="CV_Aldemar_Hernandez_AI_Engineering_Lead_EN_2026-12-07.pdf" target="_blank" rel="noopener" data-i18n="contact.cvLink">Full CV (PDF) ↗</a>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <span>© <span id="currentYear">2026</span> Aldemar Hernández — AI Engineering Lead &amp; Architect</span>
+      <span class="site-footer__right" data-i18n="footer.note">Personal Services Brochure · Madrid, Spain</span>
+    </div>
+  </footer>
+
+  <!-- Subtle toast notification for Copy Email -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
