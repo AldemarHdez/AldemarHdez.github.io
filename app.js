@@ -8,87 +8,93 @@
   const translations = {
     en: {
       ticker:
-        'AGENTIC LLM SYSTEMS  •  GUARDRAILS & EU AI ACT  •  TOKEN COST ENGINEERING  •  MULTI-TENANT CLOUD  •  B2B INDEPENDENT ADVISORY',
+        'AGENT TAKEOVER  •  TOKEN COST CUTS  •  GUARDRAILS & EU AI ACT  •  FRACTIONAL HEAD OF AI  •  CLAUDE CODE WORKSHOPS',
       'nav.status': 'Madrid · B2B Remote',
-      'nav.approach': 'Approach',
+      'nav.approach': 'Problems I fix',
       'nav.services': 'Services',
-      'nav.work': 'Track Record',
+      'nav.work': 'Results',
       'nav.contact': 'Contact',
+      'nav.blog': 'Writing',
+      'blog.tag': 'WRITING',
+      'blog.title': 'Notes from the field.',
+      'blog.all': 'All posts ↗',
+      'blog.p1.summary': 'Why vendor-built agents get stranded, a seven-question takeover checklist, and what a takeover involves.',
 
-      'hero.wordBack': 'AGENTIC',
-      'hero.wordFront': 'ARCHITECT',
+      'hero.wordBack': 'AGENTS',
+      'hero.wordFront': 'IN PRODUCTION',
+      'hero.rate': "From US$150/hour · remote from Madrid (CET)",
       'hero.bio':
-        'AI Engineering Lead &amp; Architect.<br />Production agentic systems, guardrails &amp; token cost engineering.',
-      'hero.ctaPrimary': 'Book a Call',
-      'hero.ctaSecondary': 'Explore Services',
+        'I take over, fix and run AI agents in production for engineering teams in the US and Europe.',
+      'hero.ctaPrimary': 'Book a 30-min call',
+      'hero.ctaSecondary': 'Services &amp; prices',
 
-      'clarity.tag': 'BROCHURE 01 / FAILURE-MODE ENGINEERING',
-      'clarity.headline': 'MAKE AI SAFE<br />FOR PRODUCTION.',
+      'clarity.tag': 'BROCHURE 01 / WHY TEAMS CALL ME',
+      'clarity.headline': 'AI AGENTS THAT<br />HOLD UP IN PRODUCTION.',
       'clarity.subhead':
-        'Ten years of accountability for industrial equipment that fails expensively is why I design for failure modes first — translating directly into deterministic guardrails for non-deterministic LLM systems.',
-      'clarity.cta': 'START AN ENGAGEMENT',
+        'I spent ten years responsible for industrial equipment that fails expensively. I bring the same habit to AI agents: find how they fail, then put a deterministic check in front of it.',
+      'clarity.cta': 'BOOK A 30-MIN CALL',
       'clarity.print': 'SAVE BROCHURE PDF',
       'clarity.bottomTicker':
         'CONTRACT-FIRST ARCHITECTURE  •  DETERMINISTIC GUARDRAILS  •  MEASURABLE TOKEN ECONOMICS  •  PRODUCTION OWNERSHIP',
 
-      'pillars.p1.kicker': '01 / AGENT GOVERNANCE',
-      'pillars.p1.title': 'GATED EXECUTION',
+      'pillars.p1.kicker': '01 / VENDOR LOCK-IN',
+      'pillars.p1.title': 'NOBODY HERE CAN CHANGE IT',
       'pillars.p1.desc':
-        'Schema-validated plans, pre-execution checks, and an explicit warrant recorded for every automated action before touching production.',
-      'pillars.p2.kicker': '02 / COMPLIANCE & EVIDENCE',
-      'pillars.p2.title': 'EU AI ACT READY',
+        'A vendor team built your agents and moved on. I document them, add tests and hand them to your engineers with an exit plan.',
+      'pillars.p2.kicker': '02 / COST',
+      'pillars.p2.title': 'THE BILL KEEPS GROWING',
       'pillars.p2.desc':
-        'Five-layer compliance-evidence architectures for regulated operations, enforcing deterministic acceptance criteria over probabilistic models.',
-      'pillars.p3.kicker': '03 / CONTRACT-FIRST DELIVERY',
-      'pillars.p3.title': 'SPEC-DRIVEN',
+        'Token spend grows faster than usage. On my last engagement I cut it about 4× across 100M+ tokens a month while keeping task success.',
+      'pillars.p3.kicker': '03 / CONTROL',
+      'pillars.p3.title': 'ACTIONS NOBODY APPROVED',
       'pillars.p3.desc':
-        'Architecture Decision Records, signed API contracts, characterization tests, and automated agent evaluations embedded inside CI/CD.',
-      'pillars.p4.kicker': '04 / TOKEN ECONOMICS',
-      'pillars.p4.title': 'COST CONTROL',
+        'Agents that write to production get a validated plan, a pre-execution check and an audit record for every action.',
+      'pillars.p4.kicker': '04 / COMPLIANCE',
+      'pillars.p4.title': 'AUDITORS ASK FOR EVIDENCE',
       'pillars.p4.desc':
-        'Model-stack restructuring, caching, and Gated Downshift execution — cutting recurring token bills ~4× while preserving task reliability.',
+        'For regulated operations I map agent behaviour to EU AI Act evidence, with acceptance criteria that do not depend on the model.',
 
-      'services.tag': 'BROCHURE 02 / INDEPENDENT B2B SERVICES',
-      'services.title': 'How I work with<br /><span class="text-champagne">engineering leaders.</span>',
+      'services.tag': 'BROCHURE 02 / SERVICES &amp; PRICES',
+      'services.title': 'What you can<br /><span class="text-champagne">hire me for.</span>',
       'services.subtitle':
         'I engage directly as an independent B2B specialist — no agency layers, no junior handoffs. Every engagement ships signed architecture artifacts, measurable evaluation gates, and production-grade code your team owns. The IP is yours from day one, your engineers learn to evolve the system, and every engagement includes a written exit plan.',
       'services.inquire': 'Inquire ↗',
 
       'services.s1.badge': 'ARCHITECTURE & BUILD',
-      'services.s1.title': 'Production Agentic LLM Systems',
+      'services.s1.title': 'Build an agent your team can run',
       'services.s1.desc':
-        'Design and hands-on engineering of multi-agent workflows, multi-tenant RAG, MCP/A2A tool ecosystems, and event-driven Python/FastAPI backends on AWS or GCP.',
-      'services.s1.b1': 'Multi-agent orchestration (Anthropic API, LangGraph, MCP, A2A)',
-      'services.s1.b2': 'Multi-tenant isolation, Kafka/Trino data grounding & vector search',
-      'services.s1.b3': 'Sandboxed validation and automated evaluations in CI/CD',
-      'services.s1.format': 'Sprint or Lead Build · 4–12 weeks',
+        'For product teams that need an AI agent in production, not a demo. I design it, build it with your engineers and leave it running with evals and cost limits in place.',
+      'services.s1.b1': 'Multi-agent workflows wired to your data, tools and APIs',
+      'services.s1.b2': 'Evals in CI, so a model or prompt change can\'t silently break it',
+      'services.s1.b3': 'Your engineers pair with me and own the code from the first commit',
+      'services.s1.format': 'Sprint or lead build · 4–12 weeks · US$150/hour or fixed price',
 
       'services.s2.badge': 'GOVERNANCE & SAFETY',
-      'services.s2.title': 'AI Guardrails & EU AI Act Architecture',
+      'services.s2.title': 'Stop agents from doing what nobody approved',
       'services.s2.desc':
-        'Harden probabilistic LLM agents for regulated industries with deterministic policy gates, PII redaction, auditable action warrants, and compliance-evidence mapping.',
-      'services.s2.b1': 'Schema-validated execution plans & pre-execution policy gates (OPA)',
-      'services.s2.b2': 'Cross-vendor gateway control planes (Portkey, APISIX, OpenBao)',
-      'services.s2.b3': '5-layer compliance-evidence architecture mapped to EU AI Act',
-      'services.s2.format': 'Audit & Hardening · 3–6 weeks',
+        'For regulated teams whose agents write to production systems. Every action gets a validated plan, a check before it runs and a record an auditor can read.',
+      'services.s2.b1': 'Policy checks before each action, with personal data kept out of prompts and logs',
+      'services.s2.b2': 'An audit trail of who or what approved every agent action',
+      'services.s2.b3': 'Evidence mapped to EU AI Act obligations, ready for review',
+      'services.s2.format': 'Audit &amp; hardening · 3–6 weeks · fixed price',
 
       'services.s3.badge': 'UNIT ECONOMICS',
-      'services.s3.title': 'LLM Token Economics & Cost Engineering',
+      'services.s3.title': 'Cut what your agents cost to run',
       'services.s3.desc':
-        'Turn runaway monthly inference bills into predictable unit economics without degrading accuracy, using model-stack restructuring, caching, and Gated Downshift.',
-      'services.s3.b1': 'Workload telemetry & cost attribution across 100M+ token/mo stacks',
-      'services.s3.b2': 'Gated Downshift: frontier models plan, contract-gated small models execute',
-      'services.s3.b3': 'Regression-proof evaluation benchmarks verifying task success rate',
-      'services.s3.format': 'Optimization Sprint · 2–4 weeks',
+        'For teams whose model bill grows faster than usage. I measure where the tokens go, then move work to cheaper models wherever quality holds.',
+      'services.s3.b1': 'Cost per task and per customer, not just a monthly total',
+      'services.s3.b2': 'Expensive models plan, cheaper models execute behind a quality gate',
+      'services.s3.b3': 'A before-and-after benchmark on your own tasks, so savings don\'t cost accuracy',
+      'services.s3.format': 'Optimization sprint · 2–4 weeks · fixed price',
 
       'services.s4.badge': 'EXECUTIVE ADVISORY',
-      'services.s4.title': 'Fractional Head of AI & Spec-Driven Delivery',
+      'services.s4.title': 'A part-time Head of AI',
       'services.s4.desc':
-        'Build your AI engineering function from zero or elevate an existing team with ADRs, contract-first delivery pipelines, LLMOps standards, and AI-augmented legacy QA.',
-      'services.s4.b1': 'Architecture ownership & executive technical sparring for CTOs / VPs',
-      'services.s4.b2': 'Spec → signed API contract → parallel backend/frontend workflows',
-      'services.s4.b3': 'AI-augmented characterization tests pinning legacy monolith behaviour',
-      'services.s4.format': 'Monthly B2B Retainer · Part-Time',
+        'For companies that need AI engineering leadership before a full-time hire makes sense. I set the architecture and the delivery standards, working with your CTO.',
+      'services.s4.b1': 'Architecture decisions written down, so the team knows why',
+      'services.s4.b2': 'Specs and API contracts agreed before anyone writes code',
+      'services.s4.b3': 'Tests that pin down legacy behaviour before agents touch old code',
+      'services.s4.format': 'Monthly retainer · part-time',
 
       'services.s5.badge': 'TEAM TRAINING',
       'services.s5.title': 'Claude Code Workshop for Engineering Teams',
@@ -114,52 +120,52 @@
       'process.p3.title': 'Gated Production Delivery',
       'process.p3.desc': 'Sandboxed builds, automated evals in CI/CD, and clean handover to your engineers.',
 
-      'track.ribbonLabel': 'SELECTED EXPERIENCE ACROSS',
-      'track.tag': 'BROCHURE 03 / PROVEN PRODUCTION IMPACT',
-      'track.title': 'Systems shipped in<br /><span class="text-champagne">regulated &amp; high-scale domains.</span>',
+      'track.ribbonLabel': 'INDUSTRIES',
+      'track.tag': 'BROCHURE 03 / CLIENT RESULTS',
+      'track.title': 'What changed<br /><span class="text-champagne">after I shipped.</span>',
       'track.subtitle':
-        'Every claim below comes directly from production systems built and owned across aviation, industrial IoT, enterprise SaaS, fintech, and logistics.',
+        'Outcomes of production systems I designed and led in aviation, industrial IoT and software services. Names and references on request.',
 
-      'cases.c1.title': 'Head of AI — Enterprise Agent Platform, Aviation Governance & 4× Cost Reduction',
+      'cases.c1.title': '4× lower token spend on an aviation agent platform',
       'cases.c1.summary':
-        'Built the AI engineering function from scratch and owned platform architecture across the enterprise portfolio in a regulated airline-operations setting.',
+        'An airline-operations software company needed AI agents it could trust in a regulated setting. As contract Head of AI I set up the AI engineering function, designed the agent platform and its EU AI Act evidence, and cut token spend about 4× across 100M+ tokens a month.',
       'cases.c1.m1': 'Token spend reduction across 100M+ monthly tokens',
       'cases.c1.m2': 'EU AI Act compliance-evidence architecture',
       'cases.c1.m3': 'Multi-tenant AWS departure control platform',
       'cases.c1.m4': 'Legacy monolith modules covered by AI QA strategy',
 
-      'cases.c2.title': 'Senior ML Engineer — Live Industrial Plant Multi-Agent Assistant',
+      'cases.c2.title': 'A factory-floor assistant that answers from live plant data',
       'cases.c2.summary':
-        'Co-built a LangGraph multi-agent assistant answering factory-floor questions over live Kafka (Avro/Schema Registry) & Trino streams, plus deterministic charting, LLMOps release evals, 75%-reliability downtime forecasting (XGBoost/LSTM), and multi-tenant AWS Bedrock RAG.',
+        'Plant teams needed answers from live production data, not another dashboard. I co-built a LangGraph multi-agent assistant over live Kafka and Trino streams, with deterministic charts, evals on every release and downtime forecasts at 75% reliability.',
 
-      'cases.c3.title': 'Chief Data Scientist — 20-Person AI Practice & Kubeflow Platform',
+      'cases.c3.title': 'A 20-person AI practice and the ML platform it ran on',
       'cases.c3.summary':
-        "Led nearly 20 people across 6 concurrent projects at peak. Architected the organization's Kubeflow Pipelines platform on Kubernetes, shipped FastAPI + Dapr event-driven recommendation services, Milvus vector search, facial biometric verification, and C++/Python neural character animation.",
+        'A software services firm needed an AI practice that could deliver several client projects at once. I led nearly 20 people across 6 concurrent projects and designed the Kubeflow platform they shipped on, with event-driven services, vector search and computer vision in production.',
 
       'cases.c4.title': 'Open source: a verification protocol and executable policies for AI agents',
       'cases.c4.summary':
         'a2dlc is an open protocol and state machine that verifies each step an AI coding agent takes before its work is accepted. compiled-policies turns business rules into executable contracts the agents must pass. With both, an internal team can change agent-built systems without a vendor in the loop.',
 
-      'cred.stackTag': 'DAILY PRODUCTION STACK',
+      'cred.stackTag': 'TOOLS I WORK WITH',
       'cred.s1': 'Agentic AI',
       'cred.s2': 'Guardrails',
       'cred.s3': 'Backend & Cloud',
       'cred.s4': 'Data & ML',
-      'cred.bgTag': 'INDUSTRIAL & ACADEMIC FOUNDATION',
+      'cred.bgTag': 'BACKGROUND',
       'cred.t1':
-        '<strong>Senior Data Scientist</strong> — Globant (real-estate &amp; healthcare AI) &amp; Rappi (FastAPI ETA, demand forecasting, fraud detection).',
+        '<strong>Senior data scientist</strong> at Globant and Rappi: demand forecasting, fraud detection and ETA services.',
       'cred.t2':
-        '<strong>University Lecturer</strong> — IUSH, ITM &amp; Politécnico Jaime Isaza Cadavid (AI, IoT &amp; software engineering).',
+        '<strong>University lecturer</strong> in AI, IoT and software engineering (IUSH, ITM). Workshops are taught, not presented.',
       'cred.t3':
-        '<strong>Industrial Reliability Leadership</strong> — Maintenance Director (Aceros Industriales), Electrical GMB Leader (Ternium), Mechanical Coordinator (MYM).',
+        '<strong>Ten years in heavy industry</strong>: maintenance director and electrical lead in steel plants (Ternium, Aceros Industriales). The failure-mode habit comes from here.',
       'cred.t4':
-        '<strong>M.Sc. Automation &amp; Industrial Control</strong> (ITM, 2015) · B.Eng. Electromechanical Engineering (2010) · Published papers on Adaptive Fuzzy Petri Nets &amp; Neural Networks.',
+        '<strong>M.Sc. Automation &amp; Industrial Control</strong> (ITM, 2015) · B.Eng. Electromechanical Engineering · papers on fuzzy Petri nets and neural networks.',
 
-      'contact.tag': 'BROCHURE 04 / DIRECT B2B CONTACT',
-      'contact.avail': 'OPEN FOR Q1/Q2 B2B ENGAGEMENTS',
+      'contact.tag': 'BROCHURE 04 / BOOK A CALL',
+      'contact.avail': 'TAKING NEW CLIENTS · REMOTE, US &amp; EU HOURS',
       'contact.headline': 'Need an AI system that<br />actually holds up in <span class="text-accent">production?</span>',
       'contact.sub':
-        'Reach out directly — no intermediaries. Tell me what you are shipping, where it is failing or costing too much, and we will map a concrete architectural path.',
+        'Tell me what you are shipping and where it fails or costs too much. The first 30-minute call is free.',
       'contact.copyEmail': 'Copy Email',
       'contact.l1': 'CONTRACTING MODE',
       'contact.v1': 'Independent B2B Contractor · Outside Spain',
@@ -177,87 +183,93 @@
 
     es: {
       ticker:
-        'SISTEMAS AGÉNTICOS LLM  •  GUARDRAILS Y EU AI ACT  •  INGENIERÍA DE COSTOS  •  CLOUD MULTI-TENANT  •  CONSULTORÍA B2B INDEPENDIENTE',
+        'RECUPERACIÓN DE AGENTES  •  MENOS GASTO EN TOKENS  •  GUARDRAILS Y EU AI ACT  •  HEAD OF AI FRACCIONAL  •  TALLERES DE CLAUDE CODE',
       'nav.status': 'Madrid · Remoto B2B',
-      'nav.approach': 'Enfoque',
+      'nav.approach': 'Qué resuelvo',
       'nav.services': 'Servicios',
-      'nav.work': 'Trayectoria',
+      'nav.work': 'Resultados',
       'nav.contact': 'Contacto',
+      'nav.blog': 'Blog',
+      'blog.tag': 'BLOG',
+      'blog.title': 'Notas de campo.',
+      'blog.all': 'Todos los artículos ↗',
+      'blog.p1.summary': 'Por qué los agentes construidos por un proveedor quedan abandonados, un checklist de siete preguntas para recuperarlos y en qué consiste una recuperación. Artículo en inglés.',
 
-      'hero.wordBack': 'AGÉNTICO',
-      'hero.wordFront': 'ARQUITECTO',
+      'hero.wordBack': 'AGENTES',
+      'hero.wordFront': 'EN PRODUCCIÓN',
+      'hero.rate': "Desde 150 US$/hora · en remoto desde Madrid (CET)",
       'hero.bio':
-        'AI Engineering Lead &amp; Architect.<br />Sistemas agénticos en producción, guardrails e ingeniería de costos.',
-      'hero.ctaPrimary': 'Agendar Llamada',
-      'hero.ctaSecondary': 'Ver Servicios',
+        'Recupero, arreglo y opero agentes de IA en producción para equipos de ingeniería de EE. UU. y Europa.',
+      'hero.ctaPrimary': 'Agenda 30 minutos',
+      'hero.ctaSecondary': 'Servicios y precios',
 
-      'clarity.tag': 'BROCHURE 01 / INGENIERÍA ORIENTADA A MODOS DE FALLO',
-      'clarity.headline': 'IA SEGURA PARA<br />PRODUCCIÓN REAL.',
+      'clarity.tag': 'BROCHURE 01 / POR QUÉ ME LLAMAN',
+      'clarity.headline': 'AGENTES DE IA QUE<br />AGUANTAN EN PRODUCCIÓN.',
       'clarity.subhead':
-        'Diez años respondiendo por equipos industriales donde fallar sale caro explican por qué diseño primero contra modos de fallo — llevándolo directamente a guardrails deterministas sobre modelos LLM no deterministas.',
-      'clarity.cta': 'SOLICITAR PROPUESTA',
+        'Pasé diez años a cargo de equipos industriales cuyas fallas salen caras. Llevo el mismo hábito a los agentes de IA: averiguo cómo fallan y les pongo delante un control determinista.',
+      'clarity.cta': 'AGENDA 30 MINUTOS',
       'clarity.print': 'GUARDAR BROCHURE PDF',
       'clarity.bottomTicker':
         'ARQUITECTURA CONTRACT-FIRST  •  GUARDRAILS DETERMINISTAS  •  ECONOMÍA DE TOKENS MEDIBLE  •  PROPIEDAD EN PRODUCCIÓN',
 
-      'pillars.p1.kicker': '01 / GOBERNANZA AGÉNTICA',
-      'pillars.p1.title': 'EJECUCIÓN CON COMPUERTAS',
+      'pillars.p1.kicker': '01 / DEPENDENCIA DEL PROVEEDOR',
+      'pillars.p1.title': 'NADIE AQUÍ PUEDE CAMBIARLO',
       'pillars.p1.desc':
-        'Planes validados por esquema, controles previos a ejecución y evidencia explícita registrada por cada acción automatizada antes de tocar producción.',
-      'pillars.p2.kicker': '02 / CUMPLIMIENTO Y EVIDENCIA',
-      'pillars.p2.title': 'LISTO PARA EU AI ACT',
+        'Un equipo del proveedor construyó tus agentes y se fue. Los documento, les pongo tests y se los traspaso a tus ingenieros con un plan de salida.',
+      'pillars.p2.kicker': '02 / COSTO',
+      'pillars.p2.title': 'LA FACTURA NO PARA DE CRECER',
       'pillars.p2.desc':
-        'Arquitectura de evidencia en cinco capas para operaciones reguladas, imponiendo criterios de aceptación deterministas sobre modelos probabilísticos.',
-      'pillars.p3.kicker': '03 / ENTREGA CONTRACT-FIRST',
-      'pillars.p3.title': 'ORIENTADO A ESPECIFICACIÓN',
+        'El gasto en tokens crece más rápido que el uso. En mi último proyecto lo bajé unas 4 veces sobre más de 100M de tokens al mes, sin perder tasa de éxito.',
+      'pillars.p3.kicker': '03 / CONTROL',
+      'pillars.p3.title': 'ACCIONES QUE NADIE APROBÓ',
       'pillars.p3.desc':
-        'Registros de decisiones de arquitectura (ADRs), contratos API firmados, pruebas de caracterización y evaluaciones automatizadas dentro del CI/CD.',
-      'pillars.p4.kicker': '04 / ECONOMÍA DE TOKENS',
-      'pillars.p4.title': 'CONTROL DE COSTOS',
+        'Los agentes que escriben en producción llevan un plan validado, un chequeo antes de ejecutar y un registro auditable de cada acción.',
+      'pillars.p4.kicker': '04 / CUMPLIMIENTO',
+      'pillars.p4.title': 'LOS AUDITORES PIDEN EVIDENCIA',
       'pillars.p4.desc':
-        'Reestructuración del stack de modelos, caché y patrón Gated Downshift — reduciendo ~4× el gasto mensual manteniendo la confiabilidad.',
+        'En operaciones reguladas mapeo el comportamiento de los agentes a evidencia del EU AI Act, con criterios de aceptación que no dependen del modelo.',
 
-      'services.tag': 'BROCHURE 02 / SERVICIOS B2B COMO PERSONA NATURAL',
-      'services.title': 'Cómo trabajo con<br /><span class="text-champagne">líderes de ingeniería.</span>',
+      'services.tag': 'BROCHURE 02 / SERVICIOS Y PRECIOS',
+      'services.title': 'Para qué<br /><span class="text-champagne">puedes contratarme.</span>',
       'services.subtitle':
         'Trabajo de forma directa como especialista B2B independiente — sin capas de agencia ni delegaciones junior. Cada proyecto entrega ADRs firmados, compuertas de evaluación medibles y código listo para producción que tu equipo domina. La propiedad intelectual es tuya desde el primer día, tu equipo aprende a evolucionar el sistema y cada proyecto incluye un plan de salida por escrito.',
       'services.inquire': 'Consultar ↗',
 
       'services.s1.badge': 'ARQUITECTURA Y CONSTRUCCIÓN',
-      'services.s1.title': 'Sistemas Agénticos LLM en Producción',
+      'services.s1.title': 'Un agente que tu equipo pueda operar',
       'services.s1.desc':
-        'Diseño e implementación directa de plataformas multi-agente, RAG multi-tenant, ecosistemas MCP/A2A y backends Python/FastAPI orientados a eventos sobre AWS o GCP.',
-      'services.s1.b1': 'Orquestación multi-agente (Anthropic API, LangGraph, MCP, A2A)',
-      'services.s1.b2': 'Aislamiento multi-tenant, datos en vivo con Kafka/Trino y búsqueda vectorial',
-      'services.s1.b3': 'Validación en sandbox y evaluaciones automatizadas en el pipeline CI/CD',
-      'services.s1.format': 'Sprint o Liderazgo de Build · 4–12 semanas',
+        'Para equipos de producto que necesitan un agente de IA en producción, no una demo. Lo diseño, lo construyo con tus ingenieros y lo dejo funcionando con evals y límites de costo.',
+      'services.s1.b1': 'Flujos multi-agente conectados a tus datos, herramientas y APIs',
+      'services.s1.b2': 'Evals en CI, para que un cambio de modelo o de prompt no lo rompa sin aviso',
+      'services.s1.b3': 'Tus ingenieros trabajan conmigo y son dueños del código desde el primer commit',
+      'services.s1.format': 'Sprint o liderazgo de build · 4–12 semanas · 150 US$/hora o precio fijo',
 
       'services.s2.badge': 'GOBERNANZA Y SEGURIDAD',
-      'services.s2.title': 'Guardrails de IA y Arquitectura EU AI Act',
+      'services.s2.title': 'Que los agentes no hagan lo que nadie aprobó',
       'services.s2.desc':
-        'Blindaje de agentes probabilísticos para industrias reguladas mediante compuertas de política deterministas, anonimización PII, trazabilidad auditable y mapeo EU AI Act.',
-      'services.s2.b1': 'Planes validados por esquema y compuertas previas a ejecución (OPA)',
-      'services.s2.b2': 'Planos de control multi-proveedor (Portkey, APISIX, OpenBao)',
-      'services.s2.b3': 'Arquitectura de evidencia en 5 capas alineada con EU AI Act',
-      'services.s2.format': 'Auditoría y Blindaje · 3–6 semanas',
+        'Para equipos regulados cuyos agentes escriben en sistemas de producción. Cada acción lleva un plan validado, un chequeo antes de ejecutarse y un registro que un auditor puede leer.',
+      'services.s2.b1': 'Chequeos de política antes de cada acción, sin datos personales en prompts ni logs',
+      'services.s2.b2': 'Un registro de quién o qué aprobó cada acción del agente',
+      'services.s2.b3': 'Evidencia mapeada a las obligaciones del EU AI Act, lista para revisión',
+      'services.s2.format': 'Auditoría y blindaje · 3–6 semanas · precio fijo',
 
       'services.s3.badge': 'ECONOMÍA UNITARIA',
-      'services.s3.title': 'Ingeniería de Costos y Economía de Tokens LLM',
+      'services.s3.title': 'Baja lo que cuesta operar tus agentes',
       'services.s3.desc':
-        'Convierte facturas crecientes de inferencia en costos unitarios predecibles sin sacrificar precisión, aplicando re-arquitectura de modelos, caché y Gated Downshift.',
-      'services.s3.b1': 'Telemetría y atribución de costos en cargas de +100M tokens/mes',
-      'services.s3.b2': 'Gated Downshift: modelos frontera planifican; modelos livianos ejecutan bajo contrato',
-      'services.s3.b3': 'Benchmarks anti-regresión que verifican la tasa real de éxito',
-      'services.s3.format': 'Sprint de Optimización · 2–4 semanas',
+        'Para equipos cuya factura de modelos crece más rápido que el uso. Mido a dónde van los tokens y paso trabajo a modelos más baratos donde la calidad se mantiene.',
+      'services.s3.b1': 'Costo por tarea y por cliente, no solo un total mensual',
+      'services.s3.b2': 'Los modelos caros planifican y los baratos ejecutan detrás de un control de calidad',
+      'services.s3.b3': 'Un benchmark de antes y después con tus propias tareas, para que el ahorro no cueste precisión',
+      'services.s3.format': 'Sprint de optimización · 2–4 semanas · precio fijo',
 
       'services.s4.badge': 'ADVISORY EJECUTIVO',
-      'services.s4.title': 'Head of AI Fraccional y Entrega Spec-Driven',
+      'services.s4.title': 'Un Head of AI a tiempo parcial',
       'services.s4.desc':
-        'Construye tu área de ingeniería de IA desde cero o eleva un equipo existente con ADRs, pipelines contract-first, estándares LLMOps y QA aumentada con IA para monolitos.',
-      'services.s4.b1': 'Propiedad arquitectónica y sparring técnico ejecutivo para CTOs / VPs',
-      'services.s4.b2': 'Especificación → contrato API firmado → backend y frontend en paralelo',
-      'services.s4.b3': 'Tests de caracterización generados con IA antes de refactorizar sistemas legados',
-      'services.s4.format': 'Retainer Mensual B2B · Dedicación Parcial',
+        'Para empresas que necesitan liderazgo de ingeniería de IA antes de que tenga sentido una contratación a tiempo completo. Defino la arquitectura y los estándares de entrega junto a tu CTO.',
+      'services.s4.b1': 'Decisiones de arquitectura por escrito, para que el equipo sepa el porqué',
+      'services.s4.b2': 'Specs y contratos de API acordados antes de escribir código',
+      'services.s4.b3': 'Tests que fijan el comportamiento legado antes de que los agentes toquen código viejo',
+      'services.s4.format': 'Retainer mensual · dedicación parcial',
 
       'services.s5.badge': 'FORMACIÓN PARA EQUIPOS',
       'services.s5.title': 'Taller de Claude Code para Equipos de Ingeniería',
@@ -283,52 +295,52 @@
       'process.p3.title': 'Entrega con Compuertas',
       'process.p3.desc': 'Implementación en sandbox, evaluaciones en CI/CD y transferencia limpia a tu equipo.',
 
-      'track.ribbonLabel': 'TRAYECTORIA DESTACADA EN',
-      'track.tag': 'BROCHURE 03 / IMPACTO COMPROBADO EN PRODUCCIÓN',
-      'track.title': 'Sistemas desplegados en<br /><span class="text-champagne">dominios regulados y de alta escala.</span>',
+      'track.ribbonLabel': 'SECTORES',
+      'track.tag': 'BROCHURE 03 / RESULTADOS PARA CLIENTES',
+      'track.title': 'Qué cambió<br /><span class="text-champagne">después de entregar.</span>',
       'track.subtitle':
-        'Cada resultado proviene de sistemas reales construidos y operados en aviación, IoT industrial, SaaS empresarial, fintech y logística.',
+        'Resultados de sistemas en producción que diseñé y lideré en aviación, IoT industrial y servicios de software. Nombres y referencias a pedido.',
 
-      'cases.c1.title': 'Head of AI — Plataforma Agéntica, Gobernanza en Aviación y Ahorro 4×',
+      'cases.c1.title': 'Gasto en tokens 4 veces menor en una plataforma de agentes para aviación',
       'cases.c1.summary':
-        'Construí la función de ingeniería de IA desde cero y lideré la arquitectura de plataformas en todo el portafolio corporativo dentro de un entorno regulado de operaciones aéreas.',
+        'Una empresa de software de operaciones aéreas necesitaba agentes de IA confiables en un entorno regulado. Como Head of AI por contrato armé el área de ingeniería de IA, diseñé la plataforma de agentes y su evidencia para el EU AI Act, y bajé el gasto en tokens unas 4 veces sobre más de 100M de tokens al mes.',
       'cases.c1.m1': 'Reducción de gasto sobre +100M de tokens mensuales',
       'cases.c1.m2': 'Arquitectura de evidencia para cumplimiento EU AI Act',
       'cases.c1.m3': 'Plataforma multi-tenant de control de salidas en AWS',
       'cases.c1.m4': 'Módulos de monolito cubiertos con estrategia QA con IA',
 
-      'cases.c2.title': 'Senior ML Engineer — Asistente Multi-Agente para Planta Industrial en Vivo',
+      'cases.c2.title': 'Un asistente de planta que responde con datos en vivo',
       'cases.c2.summary':
-        'Co-construí un asistente multi-agente en LangGraph sobre Kafka (Avro/Schema Registry) y Trino para responder preguntas de planta en tiempo real, generación determinista de gráficos, LLMOps con evals en release, predicción de fallos IoT (75% confiabilidad) y RAG multi-tenant en AWS Bedrock.',
+        'Los equipos de planta necesitaban respuestas con datos de producción en vivo, no otro dashboard. Co-construí un asistente multi-agente en LangGraph sobre Kafka y Trino en vivo, con gráficos deterministas, evals en cada release y predicción de paradas con 75 % de confiabilidad.',
 
-      'cases.c3.title': 'Chief Data Scientist — Práctica de IA de 20 Personas y Plataforma Kubeflow',
+      'cases.c3.title': 'Una práctica de IA de 20 personas y la plataforma de ML que la sostenía',
       'cases.c3.summary':
-        'Lideré cerca de 20 personas en 6 proyectos simultáneos. Diseñé la plataforma corporativa de Kubeflow Pipelines sobre Kubernetes, microservicios FastAPI + Dapr orientados a eventos, búsqueda vectorial con Milvus, verificación biométrica facial y redes neuronales en C++/Python.',
+        'Una empresa de servicios de software necesitaba una práctica de IA capaz de entregar varios proyectos de clientes a la vez. Lideré cerca de 20 personas en 6 proyectos simultáneos y diseñé la plataforma Kubeflow sobre la que entregaban, con servicios orientados a eventos, búsqueda vectorial y visión por computador en producción.',
 
       'cases.c4.title': 'Código abierto: protocolo de verificación y políticas ejecutables para agentes de IA',
       'cases.c4.summary':
         'a2dlc es un protocolo abierto y una máquina de estados que verifica cada paso de un agente de código antes de aceptar su trabajo. compiled-policies convierte reglas de negocio en contratos ejecutables que los agentes deben cumplir. Con los dos, un equipo interno puede cambiar sistemas hechos por agentes sin depender de un proveedor.',
 
-      'cred.stackTag': 'STACK DIARIO EN PRODUCCIÓN',
+      'cred.stackTag': 'HERRAMIENTAS CON LAS QUE TRABAJO',
       'cred.s1': 'IA Agéntica',
       'cred.s2': 'Guardrails',
       'cred.s3': 'Backend y Cloud',
       'cred.s4': 'Datos y ML',
-      'cred.bgTag': 'BASE INDUSTRIAL Y ACADÉMICA',
+      'cred.bgTag': 'TRAYECTORIA',
       'cred.t1':
-        '<strong>Senior Data Scientist</strong> — Globant (IA en real estate y salud) y Rappi (microservicios FastAPI de ETA, pronóstico de demanda y detección de fraude).',
+        '<strong>Senior data scientist</strong> en Globant y Rappi: pronóstico de demanda, detección de fraude y servicios de ETA.',
       'cred.t2':
-        '<strong>Docente Universitario</strong> — IUSH, ITM y Politécnico Jaime Isaza Cadavid (inteligencia artificial, IoT y programación).',
+        '<strong>Docente universitario</strong> de IA, IoT e ingeniería de software (IUSH, ITM). Los talleres se enseñan, no se presentan.',
       'cred.t3':
-        '<strong>Liderazgo en Confiabilidad Industrial</strong> — Director de Mantenimiento (Aceros Industriales), Líder Eléctrico GMB (Ternium), Coordinador Mecánico (MYM).',
+        '<strong>Diez años en industria pesada</strong>: director de mantenimiento y líder eléctrico en plantas siderúrgicas (Ternium, Aceros Industriales). De ahí viene el hábito de pensar en modos de falla.',
       'cred.t4':
-        '<strong>M.Sc. Automatización y Control Industrial</strong> (ITM, 2015) · Ing. Electromecánico (2010) · Publicaciones en Redes de Petri Difusas Adaptativas y Redes Neuronales.',
+        '<strong>M.Sc. Automatización y Control Industrial</strong> (ITM, 2015) · Ing. Electromecánico · publicaciones sobre redes de Petri difusas y redes neuronales.',
 
-      'contact.tag': 'BROCHURE 04 / CONTACTO B2B DIRECTO',
-      'contact.avail': 'DISPONIBLE PARA PROYECTOS B2B Q1/Q2',
+      'contact.tag': 'BROCHURE 04 / AGENDA UNA LLAMADA',
+      'contact.avail': 'ACEPTANDO CLIENTES NUEVOS · REMOTO, HORARIO EE. UU. Y UE',
       'contact.headline': '¿Necesitas un sistema de IA que<br />resista en <span class="text-accent">producción real?</span>',
       'contact.sub':
-        'Escríbeme directamente, sin intermediarios. Cuéntame qué estás construyendo, dónde falla o dónde se disparan los costos, y trazamos una hoja de ruta arquitectónica concreta.',
+        'Cuéntame qué estás construyendo y dónde falla o cuesta demasiado. La primera llamada de 30 minutos no tiene costo.',
       'contact.copyEmail': 'Copiar Correo',
       'contact.l1': 'MODALIDAD',
       'contact.v1': 'Contratista B2B Independiente · Fuera de España',

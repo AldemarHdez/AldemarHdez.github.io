@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gartner: 70% of enterprises will abandon the AI agents their vendor built. How to keep yours · Aldemar Hernández</title>
+  <meta name="description" content="Gartner predicts that by 2028, 70% of enterprises will abandon agentic AI built by vendor forward-deployed engineering. Why it happens, a seven-question takeover checklist, and what a takeover involves." />
+  <link rel="canonical" href="https://aldemarhdez.github.io/blog/keep-vendor-built-ai-agents.html" />
+  <meta name="theme-color" content="#0A0B0C" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://aldemarhdez.github.io/blog/keep-vendor-built-ai-agents.html" />
+  <meta property="og:title" content="Gartner: 70% of enterprises will abandon the AI agents their vendor built. How to keep yours" />
+  <meta property="og:description" content="Why vendor-built agents get stranded, a seven-question takeover checklist, and what a takeover involves." />
+  <meta property="og:image" content="https://aldemarhdez.github.io/assets/blog/keep-vendor-built-ai-agents-1200x630.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Infographic: Gartner predicts that by 2028, 70% of enterprises will abandon the AI agents their vendor&#39;s forward-deployed engineers built, and that fewer than 20% of those engagements turn recurring needs into product features." />
+  <meta property="article:published_time" content="2026-12-09" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://aldemarhdez.github.io/assets/blog/keep-vendor-built-ai-agents-1200x630.png" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23090a0b' stroke='%23d4ff00' stroke-width='3'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23d4ff00' font-family='sans-serif' font-weight='700' font-size='26'%3EAH%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body class="blog-page">
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-grain" aria-hidden="true"></div>
+
+  <header>
+    <nav class="nav" aria-label="Primary navigation">
+      <a href="../index.html" class="nav__logo">
+        <strong class="nav__name">Aldemar Hernández</strong>
+      </a>
+      <div class="nav__actions">
+        <div class="nav__links">
+          <a href="../index.html#services">Services</a>
+          <a href="../index.html#track-record">Results</a>
+          <a href="index.html">Writing</a>
+          <a href="../index.html#contact">Contact</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="post container">
+    <article>
+      <header class="post__head">
+        <a href="index.html" class="mono-tag">Writing</a>
+        <h1 class="post__title">Gartner: 70% of enterprises will abandon the AI agents their vendor built. How to keep yours</h1>
+        <p class="post__meta"><time datetime="2026-12-09">December 9, 2026</time> · Aldemar Hernández · 3 min read</p>
+      </header>
+
+      <figure class="post__cover">
+        <img src="../assets/blog/keep-vendor-built-ai-agents-1200x630.png" width="1200" height="630" alt="Infographic: Gartner predicts that by 2028, 70% of enterprises will abandon the AI agents their vendor&#39;s forward-deployed engineers built, and that fewer than 20% of those engagements turn recurring needs into product features." />
+      </figure>
+
+      <div class="post__body">
+        <p>On September 29, 2026, Gartner published a prediction that matters to anyone who paid a vendor to build their AI agents: by 2028, 70% of enterprises will abandon agentic AI built by vendor forward-deployed engineering (FDE) teams. Gartner gives two reasons. Running costs keep rising, and the customer can't evolve the system on its own.</p>
+
+        <p>The same release expects that, through 2028, fewer than 20% of FDE engagements will turn recurring customer needs into features of the vendor's core product. My reading: most of what a forward-deployed team builds for you stays custom code, and the people who understand it leave when the engagement ends.</p>
+
+        <h2>Why vendor-built agents get stranded</h2>
+
+        <p>I have built and run agent platforms in production, most recently as contract Head of AI for airline-operations software. These are the gaps I see most often when a system has to outlive the team that built it:</p>
+
+        <ul>
+          <li>The prompts, tools and routing rules live in the vendor's repository and in the heads of its engineers, not in yours.</li>
+          <li>There is no evaluation suite, so nobody can tell whether a change made the agent better or worse. Every change becomes a risk, and the system freezes.</li>
+          <li>Nobody measures what one task costs. The bill grows with usage, and the only lever left is to switch the agent off.</li>
+          <li>Design decisions were never written down. When the vendor team rotates, the reasons leave with them.</li>
+          <li>The agent can act on production systems, but there is no record of who or what approved each action. That stops it at the first audit.</li>
+        </ul>
+
+        <h2>A takeover checklist you can run this week</h2>
+
+        <p>Ask your team these seven questions. Each "no" is a cost you are already paying or will pay when the vendor leaves.</p>
+
+        <ol>
+          <li>Do you own the repository, the prompts, the evaluation data and the model provider accounts?</li>
+          <li>Can one of your engineers change a prompt and ship it today, without the vendor?</li>
+          <li>Does an evaluation suite run on every change and block a regression?</li>
+          <li>Do you know what one completed task costs, per model?</li>
+          <li>Are the main design decisions written down, with their reasons?</li>
+          <li>If the vendor stopped answering tomorrow, is there a written plan for who takes over and how long it would take?</li>
+          <li>Can you show an auditor who approved each action the agent took?</li>
+        </ol>
+
+        <p>The list overlaps with the six points that, according to Gartner analyst Mukul Saha, the best-scoped FDE engagements settle from day one: governance, business value delivery, IP ownership, project co-ownership, knowledge transfer and an exit strategy.</p>
+
+        <h2>What a takeover involves</h2>
+
+        <p>When a team brings me in after the vendor, the work has three parts.</p>
+
+        <ol>
+          <li><strong>Audit.</strong> I read the build as it runs: architecture, data flows, model spend and failure modes. You get the written findings even if we stop there.</li>
+          <li><strong>Lower the running cost.</strong> Cheaper models take the tasks they can handle behind a quality gate, repeated calls get cached, and plain code replaces model calls wherever a rule is enough. On the last platform I ran, this cut token spend about 4× across more than 100 million tokens a month.</li>
+          <li><strong>Hand over.</strong> Tests and evaluations that run on every change, decision records, and pairing with your engineers until they ship changes on their own. The exit plan is written before the work starts.</li>
+        </ol>
+
+        <p>Two open-source projects of mine apply the same idea of checking agent work before it is accepted. <a href="https://github.com/falsable/a2dlc" target="_blank" rel="noopener">a2dlc</a> is a protocol that verifies each step an AI coding agent takes. <a href="https://github.com/falsable/compiled-policies" target="_blank" rel="noopener">compiled-policies</a> turns business rules into executable contracts the agents must pass.</p>
+
+        <div class="post__cta">
+          <p>If a vendor built your agents and you are not sure your team could run them alone, book a 30-minute call. The takeover audit has a fixed price, agreed after that call. I work remotely from Madrid with teams in the US and Europe, from US$150/hour.</p>
+          <a href="../index.html#contact" class="pill-btn pill-btn--accent">
+            <span>Book a 30-min call</span>
+            <span class="pill-btn__circle" aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <h2 class="post__sources-title">Sources</h2>
+        <ul class="post__sources">
+          <li>Gartner, Inc., <a href="https://www.gartner.com/en/newsroom/press-releases/2026-09-29-gartner-predicts-70-percent-of-enterprises-will-abandon-agentic-ai-built-by-vendor-forward-deployed-engineering-by-2028" target="_blank" rel="noopener">press release</a>, September 29, 2026.</li>
+          <li>Emergence Digital, <a href="https://www.emergencedigital.com.au/insights/fde-washing-vendor-built-ai-agents" target="_blank" rel="noopener">summary of the release</a>, for the 20% figure and the six-point list.</li>
+        </ul>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <span>© 2026 Aldemar Hernández — independent AI agent consulting</span>
+      <a class="site-footer__right" href="../index.html">aldemarhdez.github.io</a>
+    </div>
+  </footer>
+</body>
+</html>
