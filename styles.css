@@ -777,6 +777,10 @@ html[lang='es'] .hero__title-main {
   gap: 20px;
 }
 
+.service-card--wide {
+  grid-column: 1 / -1;
+}
+
 .service-card {
   display: flex;
   flex-direction: column;

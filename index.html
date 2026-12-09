@@ -258,7 +258,7 @@
             </h2>
           </div>
           <p class="section-head__desc" data-i18n="services.subtitle">
-            I engage directly as an independent B2B specialist (persona natural) — no agency layers, no junior handoffs. Every engagement ships signed architecture artifacts, measurable evaluation gates, and production-grade code your team owns.
+            I engage directly as an independent B2B specialist — no agency layers, no junior handoffs. Every engagement ships signed architecture artifacts, measurable evaluation gates, and production-grade code your team owns. The IP is yours from day one, your engineers learn to evolve the system, and every engagement includes a written exit plan.
           </p>
         </div>
 
@@ -343,6 +343,48 @@
             </ul>
             <div class="service-card__foot">
               <span class="service-card__format" data-i18n="services.s4.format">Monthly B2B Retainer · Part-Time</span>
+              <a href="#contact" class="service-card__link" data-i18n="services.inquire">Inquire ↗</a>
+            </div>
+          </article>
+
+          <!-- Service 05 -->
+          <article class="service-card service-card--wide reveal">
+            <div class="service-card__top">
+              <span class="service-card__num">05</span>
+              <span class="service-card__badge" data-i18n="services.s5.badge">TEAM TRAINING</span>
+            </div>
+            <h3 class="service-card__title" data-i18n="services.s5.title">Claude Code Workshop for Engineering Teams</h3>
+            <p class="service-card__desc" data-i18n="services.s5.desc">
+              A hands-on day on your own repository: your engineers leave with a working harness (hooks, skills, subagents, MCP servers) and verification gates that stop agent-written code from merging unchecked. Taught by a former university lecturer who ran this setup in production as Head of AI.
+            </p>
+            <ul class="service-card__list">
+              <li data-i18n="services.s5.b1">Harness setup on your repo: CLAUDE.md, hooks, skills, subagents, MCP</li>
+              <li data-i18n="services.s5.b2">Verification first: tests, deterministic gates and review of agent-written diffs</li>
+              <li data-i18n="services.s5.b3">Token cost control: model tiers, caching and context discipline</li>
+            </ul>
+            <div class="service-card__foot">
+              <span class="service-card__format" data-i18n="services.s5.format">1 day remote · up to 12 engineers · from €2,500</span>
+              <a href="#contact" class="service-card__link" data-i18n="services.inquire">Inquire ↗</a>
+            </div>
+          </article>
+
+          <!-- Service 06 -->
+          <article class="service-card service-card--wide reveal">
+            <div class="service-card__top">
+              <span class="service-card__num">06</span>
+              <span class="service-card__badge" data-i18n="services.s6.badge">OWNERSHIP &amp; HANDOVER</span>
+            </div>
+            <h3 class="service-card__title" data-i18n="services.s6.title">Take Back the Agents a Vendor Built for You</h3>
+            <p class="service-card__desc" data-i18n="services.s6.desc">
+              If a vendor's forward-deployed engineers built your AI agents, I audit what they left, cut what it costs to run and hand it to your own engineers with tests, decision records and a rehearsed exit plan. Context: <a href="https://www.gartner.com/en/newsroom/press-releases/2026-09-29-gartner-predicts-70-percent-of-enterprises-will-abandon-agentic-ai-built-by-vendor-forward-deployed-engineering-by-2028" target="_blank" rel="noopener">"Gartner Predicts 70% of Enterprises Will Abandon Agentic AI Built by Vendor Forward-Deployed Engineering by 2028"</a> (Gartner, Inc. press release, September 29, 2026).
+            </p>
+            <ul class="service-card__list">
+              <li data-i18n="services.s6.b1">Audit of the vendor build: architecture, data flows, model spend and failure modes</li>
+              <li data-i18n="services.s6.b2">Lower running cost with model tiers, caching and deterministic gates</li>
+              <li data-i18n="services.s6.b3">Handover with tests, decision records and pairing until your team ships changes on its own</li>
+            </ul>
+            <div class="service-card__foot">
+              <span class="service-card__format" data-i18n="services.s6.format">Takeover Audit · fixed price after a 30-minute call</span>
               <a href="#contact" class="service-card__link" data-i18n="services.inquire">Inquire ↗</a>
             </div>
           </article>
@@ -478,15 +520,19 @@
           <article class="case-card case-card--oss reveal">
             <div class="case-card__meta">
               <span class="case-card__period">OPEN SOURCE &amp; METHODOLOGY</span>
-              <span class="case-card__org">GITHUB.COM/ALDEMARHDEZ</span>
+              <span class="case-card__org">GITHUB.COM/FALSABLE</span>
             </div>
-            <h3 class="case-card__title" data-i18n="cases.c4.title">Gated Downshift — Cost-Safe Agent Execution Reference</h3>
+            <h3 class="case-card__title" data-i18n="cases.c4.title">Open source: a verification protocol and executable policies for AI agents</h3>
             <p class="case-card__summary" data-i18n="cases.c4.summary">
-              Published open-source methodology and reference implementation where expensive reasoning models produce structured plans that must clear a deterministic contract gate before cheaper models execute them.
+              a2dlc is an open protocol and state machine that verifies each step an AI coding agent takes before its work is accepted. compiled-policies turns business rules into executable contracts the agents must pass. With both, an internal team can change agent-built systems without a vendor in the loop.
             </p>
             <div class="case-card__oss-link">
-              <a href="https://github.com/AldemarHdez/gated-downshift" target="_blank" rel="noopener" class="pill-btn pill-btn--glass">
-                <span>github.com/AldemarHdez/gated-downshift</span>
+              <a href="https://github.com/falsable/a2dlc" target="_blank" rel="noopener" class="pill-btn pill-btn--glass">
+                <span>github.com/falsable/a2dlc</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+              <a href="https://github.com/falsable/compiled-policies" target="_blank" rel="noopener" class="pill-btn pill-btn--glass">
+                <span>github.com/falsable/compiled-policies</span>
                 <span aria-hidden="true">↗</span>
               </a>
             </div>
@@ -585,7 +631,11 @@
           <div class="contact__grid">
             <div class="contact__meta-item">
               <span class="contact__meta-label" data-i18n="contact.l1">CONTRACTING MODE</span>
-              <span class="contact__meta-val" data-i18n="contact.v1">Independent B2B Contractor (Persona Natural) · Outside Spain</span>
+              <span class="contact__meta-val" data-i18n="contact.v1">Independent B2B Contractor · Outside Spain</span>
+            </div>
+            <div class="contact__meta-item">
+              <span class="contact__meta-label" data-i18n="contact.l5">RATE</span>
+              <span class="contact__meta-val" data-i18n="contact.v5">From US$150/hour · invoiced as an independent contractor</span>
             </div>
             <div class="contact__meta-item">
               <span class="contact__meta-label" data-i18n="contact.l2">LOCATION &amp; TIMEZONE</span>

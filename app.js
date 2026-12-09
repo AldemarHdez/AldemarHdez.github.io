@@ -51,7 +51,7 @@
       'services.tag': 'BROCHURE 02 / INDEPENDENT B2B SERVICES',
       'services.title': 'How I work with<br /><span class="text-champagne">engineering leaders.</span>',
       'services.subtitle':
-        'I engage directly as an independent B2B specialist (persona natural) — no agency layers, no junior handoffs. Every engagement ships signed architecture artifacts, measurable evaluation gates, and production-grade code your team owns.',
+        'I engage directly as an independent B2B specialist — no agency layers, no junior handoffs. Every engagement ships signed architecture artifacts, measurable evaluation gates, and production-grade code your team owns. The IP is yours from day one, your engineers learn to evolve the system, and every engagement includes a written exit plan.',
       'services.inquire': 'Inquire ↗',
 
       'services.s1.badge': 'ARCHITECTURE & BUILD',
@@ -90,6 +90,23 @@
       'services.s4.b3': 'AI-augmented characterization tests pinning legacy monolith behaviour',
       'services.s4.format': 'Monthly B2B Retainer · Part-Time',
 
+      'services.s5.badge': 'TEAM TRAINING',
+      'services.s5.title': 'Claude Code Workshop for Engineering Teams',
+      'services.s5.desc': 'A hands-on day on your own repository: your engineers leave with a working harness (hooks, skills, subagents, MCP servers) and verification gates that stop agent-written code from merging unchecked. Taught by a former university lecturer who ran this setup in production as Head of AI.',
+      'services.s5.b1': 'Harness setup on your repo: CLAUDE.md, hooks, skills, subagents, MCP',
+      'services.s5.b2': 'Verification first: tests, deterministic gates and review of agent-written diffs',
+      'services.s5.b3': 'Token cost control: model tiers, caching and context discipline',
+      'services.s5.format': '1 day remote · up to 12 engineers · from €2,500',
+
+      'services.s6.badge': 'OWNERSHIP &amp; HANDOVER',
+      'services.s6.title': 'Take Back the Agents a Vendor Built for You',
+      'services.s6.desc':
+        'If a vendor\'s forward-deployed engineers built your AI agents, I audit what they left, cut what it costs to run and hand it to your own engineers with tests, decision records and a rehearsed exit plan. Context: <a href="https://www.gartner.com/en/newsroom/press-releases/2026-09-29-gartner-predicts-70-percent-of-enterprises-will-abandon-agentic-ai-built-by-vendor-forward-deployed-engineering-by-2028" target="_blank" rel="noopener">"Gartner Predicts 70% of Enterprises Will Abandon Agentic AI Built by Vendor Forward-Deployed Engineering by 2028"</a> (Gartner, Inc. press release, September 29, 2026).',
+      'services.s6.b1': 'Audit of the vendor build: architecture, data flows, model spend and failure modes',
+      'services.s6.b2': 'Lower running cost with model tiers, caching and deterministic gates',
+      'services.s6.b3': 'Handover with tests, decision records and pairing until your team ships changes on its own',
+      'services.s6.format': 'Takeover Audit · fixed price after a 30-minute call',
+
       'process.p1.title': 'Technical Diagnostic',
       'process.p1.desc': '30-minute call to map failure modes, constraints, and measurable success criteria.',
       'process.p2.title': 'ADR & Contract Blueprint',
@@ -119,9 +136,9 @@
       'cases.c3.summary':
         "Led nearly 20 people across 6 concurrent projects at peak. Architected the organization's Kubeflow Pipelines platform on Kubernetes, shipped FastAPI + Dapr event-driven recommendation services, Milvus vector search, facial biometric verification, and C++/Python neural character animation.",
 
-      'cases.c4.title': 'Gated Downshift — Cost-Safe Agent Execution Reference',
+      'cases.c4.title': 'Open source: a verification protocol and executable policies for AI agents',
       'cases.c4.summary':
-        'Published open-source methodology and reference implementation where expensive reasoning models produce structured plans that must clear a deterministic contract gate before cheaper models execute them.',
+        'a2dlc is an open protocol and state machine that verifies each step an AI coding agent takes before its work is accepted. compiled-policies turns business rules into executable contracts the agents must pass. With both, an internal team can change agent-built systems without a vendor in the loop.',
 
       'cred.stackTag': 'DAILY PRODUCTION STACK',
       'cred.s1': 'Agentic AI',
@@ -145,7 +162,9 @@
         'Reach out directly — no intermediaries. Tell me what you are shipping, where it is failing or costing too much, and we will map a concrete architectural path.',
       'contact.copyEmail': 'Copy Email',
       'contact.l1': 'CONTRACTING MODE',
-      'contact.v1': 'Independent B2B Contractor (Persona Natural) · Outside Spain',
+      'contact.v1': 'Independent B2B Contractor · Outside Spain',
+      'contact.l5': 'RATE',
+      'contact.v5': 'From US$150/hour · invoiced as an independent contractor',
       'contact.l2': 'LOCATION & TIMEZONE',
       'contact.v2': 'Madrid, Spain (CET) · Remote EU & US Overlap',
       'contact.l3': 'LANGUAGES',
@@ -201,7 +220,7 @@
       'services.tag': 'BROCHURE 02 / SERVICIOS B2B COMO PERSONA NATURAL',
       'services.title': 'Cómo trabajo con<br /><span class="text-champagne">líderes de ingeniería.</span>',
       'services.subtitle':
-        'Trabajo de forma directa como especialista B2B independiente (persona natural) — sin capas de agencia ni delegaciones junior. Cada proyecto entrega ADRs firmados, compuertas de evaluación medibles y código listo para producción que tu equipo domina.',
+        'Trabajo de forma directa como especialista B2B independiente — sin capas de agencia ni delegaciones junior. Cada proyecto entrega ADRs firmados, compuertas de evaluación medibles y código listo para producción que tu equipo domina. La propiedad intelectual es tuya desde el primer día, tu equipo aprende a evolucionar el sistema y cada proyecto incluye un plan de salida por escrito.',
       'services.inquire': 'Consultar ↗',
 
       'services.s1.badge': 'ARQUITECTURA Y CONSTRUCCIÓN',
@@ -240,6 +259,23 @@
       'services.s4.b3': 'Tests de caracterización generados con IA antes de refactorizar sistemas legados',
       'services.s4.format': 'Retainer Mensual B2B · Dedicación Parcial',
 
+      'services.s5.badge': 'FORMACIÓN PARA EQUIPOS',
+      'services.s5.title': 'Taller de Claude Code para Equipos de Ingeniería',
+      'services.s5.desc': 'Un día práctico sobre tu propio repositorio: tus ingenieros salen con un harness funcionando (hooks, skills, subagentes, servidores MCP) y compuertas de verificación que impiden fusionar código de agentes sin revisar. Lo imparte un exprofesor universitario que operó este montaje en producción como Head of AI.',
+      'services.s5.b1': 'Harness en tu repo: CLAUDE.md, hooks, skills, subagentes, MCP',
+      'services.s5.b2': 'Verificación primero: tests, compuertas deterministas y revisión de diffs de agentes',
+      'services.s5.b3': 'Control de coste de tokens: niveles de modelo, caché y disciplina de contexto',
+      'services.s5.format': '1 día en remoto · hasta 12 ingenieros · desde 2.500 €',
+
+      'services.s6.badge': 'PROPIEDAD Y TRASPASO',
+      'services.s6.title': 'Recupera los agentes que te construyó un proveedor',
+      'services.s6.desc':
+        'Si los ingenieros desplegados (FDE) de un proveedor construyeron tus agentes de IA, audito lo que dejaron, bajo lo que cuesta mantenerlos y se los traspaso a tu equipo con tests, registros de decisiones y un plan de salida ensayado. Contexto: <a href="https://www.gartner.com/en/newsroom/press-releases/2026-09-29-gartner-predicts-70-percent-of-enterprises-will-abandon-agentic-ai-built-by-vendor-forward-deployed-engineering-by-2028" target="_blank" rel="noopener">"Gartner Predicts 70% of Enterprises Will Abandon Agentic AI Built by Vendor Forward-Deployed Engineering by 2028"</a> (comunicado de Gartner, Inc., 29 de septiembre de 2026).',
+      'services.s6.b1': 'Auditoría de lo construido: arquitectura, flujos de datos, gasto en modelos y modos de fallo',
+      'services.s6.b2': 'Menor costo de operación con niveles de modelo, caché y compuertas deterministas',
+      'services.s6.b3': 'Traspaso con tests, registros de decisiones y trabajo en pareja hasta que tu equipo haga cambios por su cuenta',
+      'services.s6.format': 'Auditoría de traspaso · precio fijo tras una llamada de 30 minutos',
+
       'process.p1.title': 'Diagnóstico Técnico',
       'process.p1.desc': 'Llamada de 30 minutos para mapear modos de fallo, restricciones y criterios de éxito.',
       'process.p2.title': 'Blueprint de ADRs y Contratos',
@@ -269,9 +305,9 @@
       'cases.c3.summary':
         'Lideré cerca de 20 personas en 6 proyectos simultáneos. Diseñé la plataforma corporativa de Kubeflow Pipelines sobre Kubernetes, microservicios FastAPI + Dapr orientados a eventos, búsqueda vectorial con Milvus, verificación biométrica facial y redes neuronales en C++/Python.',
 
-      'cases.c4.title': 'Gated Downshift — Referencia Open Source de Ejecución Segura en Costos',
+      'cases.c4.title': 'Código abierto: protocolo de verificación y políticas ejecutables para agentes de IA',
       'cases.c4.summary':
-        'Metodología e implementación de referencia publicada en código abierto: modelos de razonamiento costosos generan planes que deben superar una compuerta de contrato determinista antes de ser ejecutados por modelos económicos.',
+        'a2dlc es un protocolo abierto y una máquina de estados que verifica cada paso de un agente de código antes de aceptar su trabajo. compiled-policies convierte reglas de negocio en contratos ejecutables que los agentes deben cumplir. Con los dos, un equipo interno puede cambiar sistemas hechos por agentes sin depender de un proveedor.',
 
       'cred.stackTag': 'STACK DIARIO EN PRODUCCIÓN',
       'cred.s1': 'IA Agéntica',
@@ -295,7 +331,9 @@
         'Escríbeme directamente, sin intermediarios. Cuéntame qué estás construyendo, dónde falla o dónde se disparan los costos, y trazamos una hoja de ruta arquitectónica concreta.',
       'contact.copyEmail': 'Copiar Correo',
       'contact.l1': 'MODALIDAD',
-      'contact.v1': 'Contratista B2B Independiente (Persona Natural) · Fuera de España',
+      'contact.v1': 'Contratista B2B Independiente · Fuera de España',
+      'contact.l5': 'TARIFA',
+      'contact.v5': 'Desde 150 US$/hora · facturado como contratista independiente',
       'contact.l2': 'UBICACIÓN Y HUSO',
       'contact.v2': 'Madrid, España (CET) · Remoto con solape UE y EE. UU.',
       'contact.l3': 'IDIOMAS',
