@@ -33,7 +33,7 @@
       'clarity.subhead':
         'I spent ten years responsible for industrial equipment that fails expensively. I bring the same habit to AI agents: find how they fail, then put a deterministic check in front of it.',
       'clarity.cta': 'BOOK A 30-MIN CALL',
-      'clarity.print': 'SAVE BROCHURE PDF',
+      'clarity.print': "DOWNLOAD BROCHURE (PDF)",
       'clarity.bottomTicker':
         'CONTRACT-FIRST ARCHITECTURE  •  DETERMINISTIC GUARDRAILS  •  MEASURABLE TOKEN ECONOMICS  •  PRODUCTION OWNERSHIP',
 
@@ -54,67 +54,59 @@
       'pillars.p4.desc':
         'For regulated operations I map agent behaviour to EU AI Act evidence, with acceptance criteria that do not depend on the model.',
 
-      'services.tag': 'BROCHURE 02 / SERVICES &amp; PRICES',
-      'services.title': 'What you can<br /><span class="text-champagne">hire me for.</span>',
+      'services.tag': "BROCHURE 02 / PRICES",
+      'services.title': "Start small,<br /><span class=\"text-champagne\">move fast.</span>",
       'services.subtitle':
-        'I engage directly as an independent B2B specialist — no agency layers, no junior handoffs. Every engagement ships signed architecture artifacts, measurable evaluation gates, and production-grade code your team owns. The IP is yours from day one, your engineers learn to evolve the system, and every engagement includes a written exit plan.',
-      'services.inquire': 'Inquire ↗',
-
-      'services.s1.badge': 'ARCHITECTURE & BUILD',
-      'services.s1.title': 'Build an agent your team can run',
-      'services.s1.desc':
-        'For product teams that need an AI agent in production, not a demo. I design it, build it with your engineers and leave it running with evals and cost limits in place.',
-      'services.s1.b1': 'Multi-agent workflows wired to your data, tools and APIs',
-      'services.s1.b2': 'Evals in CI, so a model or prompt change can\'t silently break it',
-      'services.s1.b3': 'Your engineers pair with me and own the code from the first commit',
-      'services.s1.format': 'Sprint or lead build · 4–12 weeks · US$150/hour or fixed price',
-
-      'services.s2.badge': 'GOVERNANCE & SAFETY',
-      'services.s2.title': 'Stop agents from doing what nobody approved',
-      'services.s2.desc':
-        'For regulated teams whose agents write to production systems. Every action gets a validated plan, a check before it runs and a record an auditor can read.',
-      'services.s2.b1': 'Policy checks before each action, with personal data kept out of prompts and logs',
-      'services.s2.b2': 'An audit trail of who or what approved every agent action',
-      'services.s2.b3': 'Evidence mapped to EU AI Act obligations, ready for review',
-      'services.s2.format': 'Audit &amp; hardening · 3–6 weeks · fixed price',
-
-      'services.s3.badge': 'UNIT ECONOMICS',
-      'services.s3.title': 'Cut what your agents cost to run',
-      'services.s3.desc':
-        'For teams whose model bill grows faster than usage. I measure where the tokens go, then move work to cheaper models wherever quality holds.',
-      'services.s3.b1': 'Cost per task and per customer, not just a monthly total',
-      'services.s3.b2': 'Expensive models plan, cheaper models execute behind a quality gate',
-      'services.s3.b3': 'A before-and-after benchmark on your own tasks, so savings don\'t cost accuracy',
-      'services.s3.format': 'Optimization sprint · 2–4 weeks · fixed price',
-
-      'services.s4.badge': 'EXECUTIVE ADVISORY',
-      'services.s4.title': 'A part-time Head of AI',
-      'services.s4.desc':
-        'For companies that need AI engineering leadership before a full-time hire makes sense. I set the architecture and the delivery standards, working with your CTO.',
-      'services.s4.b1': 'Architecture decisions written down, so the team knows why',
-      'services.s4.b2': 'Specs and API contracts agreed before anyone writes code',
-      'services.s4.b3': 'Tests that pin down legacy behaviour before agents touch old code',
-      'services.s4.format': 'Monthly retainer · part-time',
-
-      'services.s5.badge': 'TEAM TRAINING',
-      'services.s5.title': 'Claude Code Workshop for Engineering Teams',
-      'services.s5.desc': 'A hands-on day on your own repository: your engineers leave with a working harness (hooks, skills, subagents, MCP servers) and verification gates that stop agent-written code from merging unchecked. Taught by a former university lecturer who ran this setup in production as Head of AI.',
-      'services.s5.b1': 'Harness setup on your repo: CLAUDE.md, hooks, skills, subagents, MCP',
-      'services.s5.b2': 'Verification first: tests, deterministic gates and review of agent-written diffs',
-      'services.s5.b3': 'Token cost control: model tiers, caching and context discipline',
-      'services.s5.format': '1 day remote · up to 12 engineers · from €2,500',
-
-      'services.s6.badge': 'OWNERSHIP &amp; HANDOVER',
-      'services.s6.title': 'Take Back the Agents a Vendor Built for You',
-      'services.s6.desc':
-        'If a vendor\'s forward-deployed engineers built your AI agents, I audit what they left, cut what it costs to run and hand it to your own engineers with tests, decision records and a rehearsed exit plan. Context: <a href="https://www.gartner.com/en/newsroom/press-releases/2026-09-29-gartner-predicts-70-percent-of-enterprises-will-abandon-agentic-ai-built-by-vendor-forward-deployed-engineering-by-2028" target="_blank" rel="noopener">"Gartner Predicts 70% of Enterprises Will Abandon Agentic AI Built by Vendor Forward-Deployed Engineering by 2028"</a> (Gartner, Inc. press release, September 29, 2026).',
-      'services.s6.b1': 'Audit of the vendor build: architecture, data flows, model spend and failure modes',
-      'services.s6.b2': 'Lower running cost with model tiers, caching and deterministic gates',
-      'services.s6.b3': 'Handover with tests, decision records and pairing until your team ships changes on its own',
-      'services.s6.format': 'Takeover Audit · fixed price after a 30-minute call',
+        "Prices in US dollars and no big contract to start: a 3-day check for US$750, then hands-on hours with no minimum. If a vendor built your agents, this is the fastest way to own them before you join <a href=\"https://www.gartner.com/en/newsroom/press-releases/2026-09-29-gartner-predicts-70-percent-of-enterprises-will-abandon-agentic-ai-built-by-vendor-forward-deployed-engineering-by-2028\" target=\"_blank\" rel=\"noopener\">the 70% Gartner expects to abandon them by 2028</a>. You own the code from day one.",
+      'pricing.deliver': "What you get",
+      'pricing.cta': "Book the 30-min call",
+      'pricing.p1.time': "Delivered in 3 business days",
+      'pricing.p2.time': "Starts within 48 hours · billed weekly",
+      'pricing.p2.label': "Typical work and turnaround",
+      'pricing.p3.time': "20 hours a month · month to month",
+      'pricing.p1.step': "01 · START HERE",
+      'pricing.p1.title': "72-hour agent check",
+      'pricing.p1.for': "For teams with agents in production that cost too much, fail in ways nobody can explain, or were built by a vendor.",
+      'pricing.p1.price': "US$750",
+      'pricing.p1.unit': "fixed price",
+      'pricing.p1.note': "If it doesn't give you at least one change worth more than US$750, I refund it. Credited in full to your first hours.",
+      'pricing.p1.d1': "Cost per task and where the model spend goes, from your logs or billing export",
+      'pricing.p1.d2': "The 5 biggest risks, ranked: failure modes, actions nobody approved, vendor lock-in",
+      'pricing.p1.d3': "3 quick wins with their estimated monthly savings, ready to implement",
+      'pricing.p1.d4': "A 30-minute readout with your team",
+      'pricing.p1.d5': "Read-only access is enough, under NDA",
+      'pricing.p2.step': "02 · HANDS-ON",
+      'pricing.p2.flag': "NO MINIMUM · START IN 48 H",
+      'pricing.p2.title': "Hands-on hours",
+      'pricing.p2.for': "To fix what the check found, or anything else in your agents, without a big contract.",
+      'pricing.p2.price': "US$150",
+      'pricing.p2.unit': "per hour",
+      'pricing.p2.note': "I quote the hours before each piece of work and the quote is a cap: if it takes longer, the extra hours are on me.",
+      'pricing.p2.d1': "Evals in CI that block regressions on one agent · usually 2–3 days",
+      'pricing.p2.d2': "Cheaper models and caching behind a quality gate · usually 1 week",
+      'pricing.p2.d3': "Policy checks and an audit trail for actions that write to production · 1–2 weeks",
+      'pricing.p2.d4': "Handover pack: tests, decision records and a runbook · 3–5 days",
+      'pricing.p2.d5': "Delivered as pull requests in your repo, with a short daily update",
+      'pricing.p3.step': "03 · ONGOING",
+      'pricing.p3.title': "Monthly hours",
+      'pricing.p3.for': "For teams that want a senior AI engineer on call without a full-time hire.",
+      'pricing.p3.price': "US$2,700",
+      'pricing.p3.unit': "per month",
+      'pricing.p3.note': "US$135 an hour instead of 150. Unused hours roll over to the next month.",
+      'pricing.p3.d1': "Architecture decisions and API contracts written down before code",
+      'pricing.p3.d2': "Review of agent changes before they reach production",
+      'pricing.p3.d3': "A monthly report on agent cost and reliability",
+      'pricing.p3.d4': "Same-business-day replies in US or EU hours",
+      'pricing.p3.d5': "Cancel any month, no notice period",
+      'pricing.x1.title': "Free with your first 10 hours",
+      'pricing.x1.desc': "I set up a2dlc, my open-source verification gates, on one of your repositories, so agent-written changes are checked before they merge.",
+      'pricing.x1.price': "FREE",
+      'pricing.x2.title': "Claude Code workshop · 1 day",
+      'pricing.x2.desc': "One remote day on your own repository for up to 12 engineers: hooks, skills, subagents, MCP and the verification gates that stop agent-written code from merging unchecked.",
+      'pricing.x2.price': "US$3,000",
 
       'process.p1.title': 'Technical Diagnostic',
-      'process.p1.desc': '30-minute call to map failure modes, constraints, and measurable success criteria.',
+      'process.p1.desc': "A free 30-minute call to map failure modes, constraints and measurable success criteria.",
       'process.p2.title': 'ADR & Contract Blueprint',
       'process.p2.desc': 'Written architecture decisions, signed API contracts, and explicit risk/cost boundaries.',
       'process.p3.title': 'Gated Production Delivery',
@@ -208,7 +200,7 @@
       'clarity.subhead':
         'Pasé diez años a cargo de equipos industriales cuyas fallas salen caras. Llevo el mismo hábito a los agentes de IA: averiguo cómo fallan y les pongo delante un control determinista.',
       'clarity.cta': 'AGENDA 30 MINUTOS',
-      'clarity.print': 'GUARDAR BROCHURE PDF',
+      'clarity.print': "DESCARGAR BROCHURE (PDF EN INGLÉS)",
       'clarity.bottomTicker':
         'ARQUITECTURA CONTRACT-FIRST  •  GUARDRAILS DETERMINISTAS  •  ECONOMÍA DE TOKENS MEDIBLE  •  PROPIEDAD EN PRODUCCIÓN',
 
@@ -229,67 +221,59 @@
       'pillars.p4.desc':
         'En operaciones reguladas mapeo el comportamiento de los agentes a evidencia del EU AI Act, con criterios de aceptación que no dependen del modelo.',
 
-      'services.tag': 'BROCHURE 02 / SERVICIOS Y PRECIOS',
-      'services.title': 'Para qué<br /><span class="text-champagne">puedes contratarme.</span>',
+      'services.tag': "BROCHURE 02 / PRECIOS",
+      'services.title': "Empieza pequeño,<br /><span class=\"text-champagne\">avanza rápido.</span>",
       'services.subtitle':
-        'Trabajo de forma directa como especialista B2B independiente — sin capas de agencia ni delegaciones junior. Cada proyecto entrega ADRs firmados, compuertas de evaluación medibles y código listo para producción que tu equipo domina. La propiedad intelectual es tuya desde el primer día, tu equipo aprende a evolucionar el sistema y cada proyecto incluye un plan de salida por escrito.',
-      'services.inquire': 'Consultar ↗',
-
-      'services.s1.badge': 'ARQUITECTURA Y CONSTRUCCIÓN',
-      'services.s1.title': 'Un agente que tu equipo pueda operar',
-      'services.s1.desc':
-        'Para equipos de producto que necesitan un agente de IA en producción, no una demo. Lo diseño, lo construyo con tus ingenieros y lo dejo funcionando con evals y límites de costo.',
-      'services.s1.b1': 'Flujos multi-agente conectados a tus datos, herramientas y APIs',
-      'services.s1.b2': 'Evals en CI, para que un cambio de modelo o de prompt no lo rompa sin aviso',
-      'services.s1.b3': 'Tus ingenieros trabajan conmigo y son dueños del código desde el primer commit',
-      'services.s1.format': 'Sprint o liderazgo de build · 4–12 semanas · 150 US$/hora o precio fijo',
-
-      'services.s2.badge': 'GOBERNANZA Y SEGURIDAD',
-      'services.s2.title': 'Que los agentes no hagan lo que nadie aprobó',
-      'services.s2.desc':
-        'Para equipos regulados cuyos agentes escriben en sistemas de producción. Cada acción lleva un plan validado, un chequeo antes de ejecutarse y un registro que un auditor puede leer.',
-      'services.s2.b1': 'Chequeos de política antes de cada acción, sin datos personales en prompts ni logs',
-      'services.s2.b2': 'Un registro de quién o qué aprobó cada acción del agente',
-      'services.s2.b3': 'Evidencia mapeada a las obligaciones del EU AI Act, lista para revisión',
-      'services.s2.format': 'Auditoría y blindaje · 3–6 semanas · precio fijo',
-
-      'services.s3.badge': 'ECONOMÍA UNITARIA',
-      'services.s3.title': 'Baja lo que cuesta operar tus agentes',
-      'services.s3.desc':
-        'Para equipos cuya factura de modelos crece más rápido que el uso. Mido a dónde van los tokens y paso trabajo a modelos más baratos donde la calidad se mantiene.',
-      'services.s3.b1': 'Costo por tarea y por cliente, no solo un total mensual',
-      'services.s3.b2': 'Los modelos caros planifican y los baratos ejecutan detrás de un control de calidad',
-      'services.s3.b3': 'Un benchmark de antes y después con tus propias tareas, para que el ahorro no cueste precisión',
-      'services.s3.format': 'Sprint de optimización · 2–4 semanas · precio fijo',
-
-      'services.s4.badge': 'ADVISORY EJECUTIVO',
-      'services.s4.title': 'Un Head of AI a tiempo parcial',
-      'services.s4.desc':
-        'Para empresas que necesitan liderazgo de ingeniería de IA antes de que tenga sentido una contratación a tiempo completo. Defino la arquitectura y los estándares de entrega junto a tu CTO.',
-      'services.s4.b1': 'Decisiones de arquitectura por escrito, para que el equipo sepa el porqué',
-      'services.s4.b2': 'Specs y contratos de API acordados antes de escribir código',
-      'services.s4.b3': 'Tests que fijan el comportamiento legado antes de que los agentes toquen código viejo',
-      'services.s4.format': 'Retainer mensual · dedicación parcial',
-
-      'services.s5.badge': 'FORMACIÓN PARA EQUIPOS',
-      'services.s5.title': 'Taller de Claude Code para Equipos de Ingeniería',
-      'services.s5.desc': 'Un día práctico sobre tu propio repositorio: tus ingenieros salen con un harness funcionando (hooks, skills, subagentes, servidores MCP) y compuertas de verificación que impiden fusionar código de agentes sin revisar. Lo imparte un exprofesor universitario que operó este montaje en producción como Head of AI.',
-      'services.s5.b1': 'Harness en tu repo: CLAUDE.md, hooks, skills, subagentes, MCP',
-      'services.s5.b2': 'Verificación primero: tests, compuertas deterministas y revisión de diffs de agentes',
-      'services.s5.b3': 'Control de coste de tokens: niveles de modelo, caché y disciplina de contexto',
-      'services.s5.format': '1 día en remoto · hasta 12 ingenieros · desde 2.500 €',
-
-      'services.s6.badge': 'PROPIEDAD Y TRASPASO',
-      'services.s6.title': 'Recupera los agentes que te construyó un proveedor',
-      'services.s6.desc':
-        'Si los ingenieros desplegados (FDE) de un proveedor construyeron tus agentes de IA, audito lo que dejaron, bajo lo que cuesta mantenerlos y se los traspaso a tu equipo con tests, registros de decisiones y un plan de salida ensayado. Contexto: <a href="https://www.gartner.com/en/newsroom/press-releases/2026-09-29-gartner-predicts-70-percent-of-enterprises-will-abandon-agentic-ai-built-by-vendor-forward-deployed-engineering-by-2028" target="_blank" rel="noopener">"Gartner Predicts 70% of Enterprises Will Abandon Agentic AI Built by Vendor Forward-Deployed Engineering by 2028"</a> (comunicado de Gartner, Inc., 29 de septiembre de 2026).',
-      'services.s6.b1': 'Auditoría de lo construido: arquitectura, flujos de datos, gasto en modelos y modos de fallo',
-      'services.s6.b2': 'Menor costo de operación con niveles de modelo, caché y compuertas deterministas',
-      'services.s6.b3': 'Traspaso con tests, registros de decisiones y trabajo en pareja hasta que tu equipo haga cambios por su cuenta',
-      'services.s6.format': 'Auditoría de traspaso · precio fijo tras una llamada de 30 minutos',
+        "Precios en dólares y sin contrato grande para empezar: una revisión de 3 días por US$750 y luego horas sin mínimo. Si un proveedor construyó tus agentes, es la forma más rápida de quedártelos antes de entrar en <a href=\"https://www.gartner.com/en/newsroom/press-releases/2026-09-29-gartner-predicts-70-percent-of-enterprises-will-abandon-agentic-ai-built-by-vendor-forward-deployed-engineering-by-2028\" target=\"_blank\" rel=\"noopener\">el 70 % que según Gartner los abandonará para 2028</a>. El código es tuyo desde el primer día.",
+      'pricing.deliver': "Qué recibes",
+      'pricing.cta': "Agenda la llamada de 30 min",
+      'pricing.p1.time': "Entregada en 3 días hábiles",
+      'pricing.p2.time': "Empiezo en 48 horas · se factura cada semana",
+      'pricing.p2.label': "Trabajos típicos y plazo",
+      'pricing.p3.time': "20 horas al mes · mes a mes",
+      'pricing.p1.step': "01 · EMPIEZA AQUÍ",
+      'pricing.p1.title': "Revisión de agentes en 72 horas",
+      'pricing.p1.for': "Para equipos con agentes en producción que cuestan demasiado, fallan sin que nadie sepa por qué o los construyó un proveedor.",
+      'pricing.p1.price': "US$750",
+      'pricing.p1.unit': "precio fijo",
+      'pricing.p1.note': "Si no te da al menos un cambio que valga más de US$750, te devuelvo el dinero. Se descuenta completa de tus primeras horas.",
+      'pricing.p1.d1': "Costo por tarea y en qué se va el gasto en modelos, a partir de tus logs o de la factura",
+      'pricing.p1.d2': "Los 5 riesgos más graves, ordenados: fallos, acciones que nadie aprobó y dependencia del proveedor",
+      'pricing.p1.d3': "3 mejoras rápidas con su ahorro mensual estimado, listas para implementar",
+      'pricing.p1.d4': "Una presentación de 30 minutos con tu equipo",
+      'pricing.p1.d5': "Basta con acceso de solo lectura, con NDA",
+      'pricing.p2.step': "02 · MANOS A LA OBRA",
+      'pricing.p2.flag': "SIN MÍNIMO · EMPIEZO EN 48 H",
+      'pricing.p2.title': "Horas de trabajo",
+      'pricing.p2.for': "Para arreglar lo que encontró la revisión, o cualquier otra cosa de tus agentes, sin un contrato grande.",
+      'pricing.p2.price': "US$150",
+      'pricing.p2.unit': "por hora",
+      'pricing.p2.note': "Antes de cada trabajo te digo cuántas horas lleva y esa cifra es un tope: si tardo más, las horas extra corren por mi cuenta.",
+      'pricing.p2.d1': "Evals en CI que bloquean regresiones en un agente · normalmente 2–3 días",
+      'pricing.p2.d2': "Modelos más baratos y caché detrás de un control de calidad · normalmente 1 semana",
+      'pricing.p2.d3': "Controles de políticas y registro de auditoría para las acciones que escriben en producción · 1–2 semanas",
+      'pricing.p2.d4': "Paquete de traspaso: tests, registros de decisiones y runbook · 3–5 días",
+      'pricing.p2.d5': "Entregado como pull requests en tu repositorio, con un resumen diario",
+      'pricing.p3.step': "03 · CONTINUO",
+      'pricing.p3.title': "Horas mensuales",
+      'pricing.p3.for': "Para equipos que quieren un ingeniero de IA senior disponible sin contratar a alguien a tiempo completo.",
+      'pricing.p3.price': "US$2.700",
+      'pricing.p3.unit': "al mes",
+      'pricing.p3.note': "US$135 la hora en vez de 150. Las horas sin usar pasan al mes siguiente.",
+      'pricing.p3.d1': "Decisiones de arquitectura y contratos de API por escrito antes de escribir código",
+      'pricing.p3.d2': "Revisión de los cambios en los agentes antes de que lleguen a producción",
+      'pricing.p3.d3': "Un informe mensual de costo y fiabilidad de los agentes",
+      'pricing.p3.d4': "Respuesta el mismo día hábil, en horario de EE. UU. o de Europa",
+      'pricing.p3.d5': "Cancelas cualquier mes, sin preaviso",
+      'pricing.x1.title': "Gratis con tus primeras 10 horas",
+      'pricing.x1.desc': "Configuro a2dlc, mis controles de verificación de código abierto, en uno de tus repositorios, para que los cambios que escriben los agentes se revisen antes de fusionarse.",
+      'pricing.x1.price': "GRATIS",
+      'pricing.x2.title': "Taller de Claude Code · 1 día",
+      'pricing.x2.desc': "Un día en remoto sobre tu propio repositorio, para hasta 12 ingenieros: hooks, skills, subagentes, MCP y los controles que impiden fusionar sin revisar el código que escriben los agentes.",
+      'pricing.x2.price': "US$3.000",
 
       'process.p1.title': 'Diagnóstico Técnico',
-      'process.p1.desc': 'Llamada de 30 minutos para mapear modos de fallo, restricciones y criterios de éxito.',
+      'process.p1.desc': "Una llamada gratuita de 30 minutos para mapear fallos, restricciones y criterios de éxito medibles.",
       'process.p2.title': 'Blueprint de ADRs y Contratos',
       'process.p2.desc': 'Decisiones arquitectónicas escritas, contratos API firmados y límites explícitos de riesgo y costo.',
       'process.p3.title': 'Entrega con Compuertas',
@@ -499,15 +483,6 @@
     });
   }
 
-  // Print / Save Brochure PDF trigger
-  const printBtn = document.getElementById('printBrochureBtn');
-  if (printBtn) {
-    printBtn.addEventListener('click', () => {
-      // Ensure all reveal elements are visible before printing
-      document.querySelectorAll('.reveal').forEach((el) => el.classList.add('is-visible'));
-      window.print();
-    });
-  }
 
   // Dynamic footer year
   const yearEl = document.getElementById('currentYear');

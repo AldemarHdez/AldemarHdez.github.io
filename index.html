@@ -10,7 +10,7 @@
   <meta property="og:url" content="https://aldemarhdez.github.io/" />
   <meta property="og:title" content="Aldemar Hernández · AI agents taken over, fixed and run in production" />
   <meta property="og:description" content="Take over the AI agents a vendor built for you, cut their running cost and hand them to your team. From US$150/hour." />
-  <meta property="og:image" content="https://aldemarhdez.github.io/assets/portrait-editorial.jpg" />
+  <meta property="og:image" content="https://aldemarhdez.github.io/assets/og-home-1200x630.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23090a0b' stroke='%23d4ff00' stroke-width='3'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23d4ff00' font-family='sans-serif' font-weight='700' font-size='26'%3EAH%3C/text%3E%3C/svg%3E" />
 
@@ -144,10 +144,10 @@
                   <span data-i18n="clarity.cta">BOOK A 30-MIN CALL</span>
                   <span aria-hidden="true">→</span>
                 </a>
-                <button type="button" class="rect-btn rect-btn--ghost" id="printBrochureBtn">
-                  <span data-i18n="clarity.print">SAVE BROCHURE PDF</span>
+                <a href="assets/brochure/aldemar-hernandez-ai-agents-brochure.pdf" download class="rect-btn rect-btn--ghost" id="brochureBtn">
+                  <span data-i18n="clarity.print">DOWNLOAD BROCHURE (PDF)</span>
                   <span aria-hidden="true">↓</span>
-                </button>
+                </a>
               </div>
             </div>
           </div>
@@ -250,143 +250,104 @@
       <div class="container">
         <div class="section-head reveal">
           <div class="section-head__left">
-            <span class="mono-tag" data-i18n="services.tag">BROCHURE 02 / SERVICES &amp; PRICES</span>
+            <span class="mono-tag" data-i18n="services.tag">BROCHURE 02 / PRICES</span>
             <h2 class="section-title" data-i18n="services.title">
-              What you can<br /><span class="text-champagne">hire me for.</span>
+              Start small,<br /><span class="text-champagne">move fast.</span>
             </h2>
           </div>
           <p class="section-head__desc" data-i18n="services.subtitle">
-            I engage directly as an independent B2B specialist — no agency layers, no junior handoffs. Every engagement ships signed architecture artifacts, measurable evaluation gates, and production-grade code your team owns. The IP is yours from day one, your engineers learn to evolve the system, and every engagement includes a written exit plan.
+            Prices in US dollars and no big contract to start: a 3-day check for US$750, then hands-on hours with no minimum. If a vendor built your agents, this is the fastest way to own them before you join <a href="https://www.gartner.com/en/newsroom/press-releases/2026-09-29-gartner-predicts-70-percent-of-enterprises-will-abandon-agentic-ai-built-by-vendor-forward-deployed-engineering-by-2028" target="_blank" rel="noopener">the 70% Gartner expects to abandon them by 2028</a>. You own the code from day one.
           </p>
         </div>
 
-        <div class="services__grid">
-          <!-- Service 01 -->
-          <article class="service-card service-card--wide reveal">
+        <div class="pricing__grid">
+          <article class="service-card price-card reveal">
             <div class="service-card__top">
-              <span class="service-card__num">01</span>
-              <span class="service-card__badge" data-i18n="services.s6.badge">OWNERSHIP &amp; HANDOVER</span>
+              <span class="service-card__num" data-i18n="pricing.p1.step">01 · START HERE</span>
             </div>
-            <h3 class="service-card__title" data-i18n="services.s6.title">Take Back the Agents a Vendor Built for You</h3>
-            <p class="service-card__desc" data-i18n="services.s6.desc">
-              If a vendor's forward-deployed engineers built your AI agents, I audit what they left, cut what it costs to run and hand it to your own engineers with tests, decision records and a rehearsed exit plan. Context: <a href="https://www.gartner.com/en/newsroom/press-releases/2026-09-29-gartner-predicts-70-percent-of-enterprises-will-abandon-agentic-ai-built-by-vendor-forward-deployed-engineering-by-2028" target="_blank" rel="noopener">"Gartner Predicts 70% of Enterprises Will Abandon Agentic AI Built by Vendor Forward-Deployed Engineering by 2028"</a> (Gartner, Inc. press release, September 29, 2026).
-            </p>
+            <h3 class="service-card__title" data-i18n="pricing.p1.title">72-hour agent check</h3>
+            <p class="service-card__desc" data-i18n="pricing.p1.for">For teams with agents in production that cost too much, fail in ways nobody can explain, or were built by a vendor.</p>
+            <div class="price">
+              <span class="price__amount" data-i18n="pricing.p1.price">US$750</span>
+              <span class="price__unit" data-i18n="pricing.p1.unit">fixed price</span>
+            </div>
+            <p class="price__time" data-i18n="pricing.p1.time">Delivered in 3 business days</p>
+            <p class="price__note" data-i18n="pricing.p1.note">If it doesn't give you at least one change worth more than US$750, I refund it. Credited in full to your first hours.</p>
+            <span class="price-card__label" data-i18n="pricing.deliver">What you get</span>
             <ul class="service-card__list">
-              <li data-i18n="services.s6.b1">Audit of the vendor build: architecture, data flows, model spend and failure modes</li>
-              <li data-i18n="services.s6.b2">Lower running cost with model tiers, caching and deterministic gates</li>
-              <li data-i18n="services.s6.b3">Handover with tests, decision records and pairing until your team ships changes on its own</li>
+              <li data-i18n="pricing.p1.d1">Cost per task and where the model spend goes, from your logs or billing export</li>
+              <li data-i18n="pricing.p1.d2">The 5 biggest risks, ranked: failure modes, actions nobody approved, vendor lock-in</li>
+              <li data-i18n="pricing.p1.d3">3 quick wins with their estimated monthly savings, ready to implement</li>
+              <li data-i18n="pricing.p1.d4">A 30-minute readout with your team</li>
+              <li data-i18n="pricing.p1.d5">Read-only access is enough, under NDA</li>
             </ul>
-            <div class="service-card__foot">
-              <span class="service-card__format" data-i18n="services.s6.format">Takeover Audit · fixed price after a 30-minute call</span>
-              <a href="#contact" class="service-card__link" data-i18n="services.inquire">Inquire ↗</a>
-            </div>
+            <a href="#contact" class="rect-btn rect-btn--ghost price-card__cta"><span data-i18n="pricing.cta">Book the 30-min call</span></a>
           </article>
 
-          <!-- Service 02 -->
-          <article class="service-card reveal">
+          <article class="service-card price-card price-card--featured reveal">
             <div class="service-card__top">
-              <span class="service-card__num">02</span>
-              <span class="service-card__badge" data-i18n="services.s1.badge">ARCHITECTURE & BUILD</span>
+              <span class="service-card__num" data-i18n="pricing.p2.step">02 · HANDS-ON</span>
+              <span class="price-card__flag" data-i18n="pricing.p2.flag">NO MINIMUM · START IN 48 H</span>
             </div>
-            <h3 class="service-card__title" data-i18n="services.s1.title">Build an agent your team can run</h3>
-            <p class="service-card__desc" data-i18n="services.s1.desc">
-              For product teams that need an AI agent in production, not a demo. I design it, build it with your engineers and leave it running with evals and cost limits in place.
-            </p>
+            <h3 class="service-card__title" data-i18n="pricing.p2.title">Hands-on hours</h3>
+            <p class="service-card__desc" data-i18n="pricing.p2.for">To fix what the check found, or anything else in your agents, without a big contract.</p>
+            <div class="price">
+              <span class="price__amount" data-i18n="pricing.p2.price">US$150</span>
+              <span class="price__unit" data-i18n="pricing.p2.unit">per hour</span>
+            </div>
+            <p class="price__time" data-i18n="pricing.p2.time">Starts within 48 hours · billed weekly</p>
+            <p class="price__note" data-i18n="pricing.p2.note">I quote the hours before each piece of work and the quote is a cap: if it takes longer, the extra hours are on me.</p>
+            <span class="price-card__label" data-i18n="pricing.p2.label">Typical work and turnaround</span>
             <ul class="service-card__list">
-              <li data-i18n="services.s1.b1">Multi-agent workflows wired to your data, tools and APIs</li>
-              <li data-i18n="services.s1.b2">Evals in CI, so a model or prompt change can't silently break it</li>
-              <li data-i18n="services.s1.b3">Your engineers pair with me and own the code from the first commit</li>
+              <li data-i18n="pricing.p2.d1">Evals in CI that block regressions on one agent · usually 2–3 days</li>
+              <li data-i18n="pricing.p2.d2">Cheaper models and caching behind a quality gate · usually 1 week</li>
+              <li data-i18n="pricing.p2.d3">Policy checks and an audit trail for actions that write to production · 1–2 weeks</li>
+              <li data-i18n="pricing.p2.d4">Handover pack: tests, decision records and a runbook · 3–5 days</li>
+              <li data-i18n="pricing.p2.d5">Delivered as pull requests in your repo, with a short daily update</li>
             </ul>
-            <div class="service-card__foot">
-              <span class="service-card__format" data-i18n="services.s1.format">Sprint or lead build · 4–12 weeks · US$150/hour or fixed price</span>
-              <a href="#contact" class="service-card__link" data-i18n="services.inquire">Inquire ↗</a>
-            </div>
+            <a href="#contact" class="rect-btn rect-btn--accent price-card__cta"><span data-i18n="pricing.cta">Book the 30-min call</span></a>
           </article>
 
-          <!-- Service 03 -->
-          <article class="service-card reveal">
+          <article class="service-card price-card reveal">
             <div class="service-card__top">
-              <span class="service-card__num">03</span>
-              <span class="service-card__badge" data-i18n="services.s2.badge">GOVERNANCE & SAFETY</span>
+              <span class="service-card__num" data-i18n="pricing.p3.step">03 · ONGOING</span>
             </div>
-            <h3 class="service-card__title" data-i18n="services.s2.title">Stop agents from doing what nobody approved</h3>
-            <p class="service-card__desc" data-i18n="services.s2.desc">
-              For regulated teams whose agents write to production systems. Every action gets a validated plan, a check before it runs and a record an auditor can read.
-            </p>
+            <h3 class="service-card__title" data-i18n="pricing.p3.title">Monthly hours</h3>
+            <p class="service-card__desc" data-i18n="pricing.p3.for">For teams that want a senior AI engineer on call without a full-time hire.</p>
+            <div class="price">
+              <span class="price__amount" data-i18n="pricing.p3.price">US$2,700</span>
+              <span class="price__unit" data-i18n="pricing.p3.unit">per month</span>
+            </div>
+            <p class="price__time" data-i18n="pricing.p3.time">20 hours a month · month to month</p>
+            <p class="price__note" data-i18n="pricing.p3.note">US$135 an hour instead of 150. Unused hours roll over to the next month.</p>
+            <span class="price-card__label" data-i18n="pricing.deliver">What you get</span>
             <ul class="service-card__list">
-              <li data-i18n="services.s2.b1">Policy checks before each action, with personal data kept out of prompts and logs</li>
-              <li data-i18n="services.s2.b2">An audit trail of who or what approved every agent action</li>
-              <li data-i18n="services.s2.b3">Evidence mapped to EU AI Act obligations, ready for review</li>
+              <li data-i18n="pricing.p3.d1">Architecture decisions and API contracts written down before code</li>
+              <li data-i18n="pricing.p3.d2">Review of agent changes before they reach production</li>
+              <li data-i18n="pricing.p3.d3">A monthly report on agent cost and reliability</li>
+              <li data-i18n="pricing.p3.d4">Same-business-day replies in US or EU hours</li>
+              <li data-i18n="pricing.p3.d5">Cancel any month, no notice period</li>
             </ul>
-            <div class="service-card__foot">
-              <span class="service-card__format" data-i18n="services.s2.format">Audit &amp; hardening · 3–6 weeks · fixed price</span>
-              <a href="#contact" class="service-card__link" data-i18n="services.inquire">Inquire ↗</a>
-            </div>
+            <a href="#contact" class="rect-btn rect-btn--ghost price-card__cta"><span data-i18n="pricing.cta">Book the 30-min call</span></a>
           </article>
+        </div>
 
-          <!-- Service 04 -->
-          <article class="service-card reveal">
-            <div class="service-card__top">
-              <span class="service-card__num">04</span>
-              <span class="service-card__badge" data-i18n="services.s3.badge">UNIT ECONOMICS</span>
+        <div class="pricing__extras reveal">
+          <div class="pricing__extra">
+            <div>
+              <strong data-i18n="pricing.x1.title">Free with your first 10 hours</strong>
+              <p data-i18n="pricing.x1.desc">I set up a2dlc, my open-source verification gates, on one of your repositories, so agent-written changes are checked before they merge.</p>
             </div>
-            <h3 class="service-card__title" data-i18n="services.s3.title">Cut what your agents cost to run</h3>
-            <p class="service-card__desc" data-i18n="services.s3.desc">
-              For teams whose model bill grows faster than usage. I measure where the tokens go, then move work to cheaper models wherever quality holds.
-            </p>
-            <ul class="service-card__list">
-              <li data-i18n="services.s3.b1">Cost per task and per customer, not just a monthly total</li>
-              <li data-i18n="services.s3.b2">Expensive models plan, cheaper models execute behind a quality gate</li>
-              <li data-i18n="services.s3.b3">A before-and-after benchmark on your own tasks, so savings don't cost accuracy</li>
-            </ul>
-            <div class="service-card__foot">
-              <span class="service-card__format" data-i18n="services.s3.format">Optimization sprint · 2–4 weeks · fixed price</span>
-              <a href="#contact" class="service-card__link" data-i18n="services.inquire">Inquire ↗</a>
-            </div>
-          </article>
+            <span class="price__amount price__amount--sm" data-i18n="pricing.x1.price">FREE</span>
+          </div>
 
-          <!-- Service 05 -->
-          <article class="service-card reveal">
-            <div class="service-card__top">
-              <span class="service-card__num">05</span>
-              <span class="service-card__badge" data-i18n="services.s4.badge">EXECUTIVE ADVISORY</span>
+          <div class="pricing__extra">
+            <div>
+              <strong data-i18n="pricing.x2.title">Claude Code workshop · 1 day</strong>
+              <p data-i18n="pricing.x2.desc">One remote day on your own repository for up to 12 engineers: hooks, skills, subagents, MCP and the verification gates that stop agent-written code from merging unchecked.</p>
             </div>
-            <h3 class="service-card__title" data-i18n="services.s4.title">A part-time Head of AI</h3>
-            <p class="service-card__desc" data-i18n="services.s4.desc">
-              For companies that need AI engineering leadership before a full-time hire makes sense. I set the architecture and the delivery standards, working with your CTO.
-            </p>
-            <ul class="service-card__list">
-              <li data-i18n="services.s4.b1">Architecture decisions written down, so the team knows why</li>
-              <li data-i18n="services.s4.b2">Specs and API contracts agreed before anyone writes code</li>
-              <li data-i18n="services.s4.b3">Tests that pin down legacy behaviour before agents touch old code</li>
-            </ul>
-            <div class="service-card__foot">
-              <span class="service-card__format" data-i18n="services.s4.format">Monthly retainer · part-time</span>
-              <a href="#contact" class="service-card__link" data-i18n="services.inquire">Inquire ↗</a>
-            </div>
-          </article>
-
-          <!-- Service 06 -->
-          <article class="service-card service-card--wide reveal">
-            <div class="service-card__top">
-              <span class="service-card__num">06</span>
-              <span class="service-card__badge" data-i18n="services.s5.badge">TEAM TRAINING</span>
-            </div>
-            <h3 class="service-card__title" data-i18n="services.s5.title">Claude Code Workshop for Engineering Teams</h3>
-            <p class="service-card__desc" data-i18n="services.s5.desc">
-              A hands-on day on your own repository: your engineers leave with a working harness (hooks, skills, subagents, MCP servers) and verification gates that stop agent-written code from merging unchecked. Taught by a former university lecturer who ran this setup in production as Head of AI.
-            </p>
-            <ul class="service-card__list">
-              <li data-i18n="services.s5.b1">Harness setup on your repo: CLAUDE.md, hooks, skills, subagents, MCP</li>
-              <li data-i18n="services.s5.b2">Verification first: tests, deterministic gates and review of agent-written diffs</li>
-              <li data-i18n="services.s5.b3">Token cost control: model tiers, caching and context discipline</li>
-            </ul>
-            <div class="service-card__foot">
-              <span class="service-card__format" data-i18n="services.s5.format">1 day remote · up to 12 engineers · from €2,500</span>
-              <a href="#contact" class="service-card__link" data-i18n="services.inquire">Inquire ↗</a>
-            </div>
-          </article>
-
+            <span class="price__amount price__amount--sm" data-i18n="pricing.x2.price">US$3,000</span>
+          </div>
         </div>
 
         <!-- Compact Engagement Process Strip -->
@@ -394,7 +355,7 @@
           <div class="process-bar__item">
             <span class="process-bar__step">STEP 01</span>
             <strong data-i18n="process.p1.title">Technical Diagnostic</strong>
-            <p data-i18n="process.p1.desc">30-minute call to map failure modes, constraints, and measurable success criteria.</p>
+            <p data-i18n="process.p1.desc">A free 30-minute call to map failure modes, constraints and measurable success criteria.</p>
           </div>
           <div class="process-bar__item">
             <span class="process-bar__step">STEP 02</span>

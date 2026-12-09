@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Aldemar Hernández · AI agents taken over, fixed and run in production</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+<style>
+  /* Source of the brochure PDF. Render: Chromium page.pdf, format Letter, printBackground true. */
+  @page { size: Letter; margin: 0; }
+  :root {
+    --ink: #0d0f12;
+    --muted: #4a4f57;
+    --rule: #d9dcd6;
+    --paper: #ffffff;
+    --tint: #f3f4f1;
+    --lime: #d4ff00;
+    --obsidian: #090a0b;
+    --on-dark: #f5f5f3;
+    --on-dark-2: #a4a7ae;
+    --bar-gray: #5b6068;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #e9eae6; }
+  body { font-family: 'Inter', sans-serif; color: var(--ink); font-size: 8.6pt; line-height: 1.42; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  a { color: inherit; text-decoration: none; }
+  .page { width: 8.5in; height: 11in; padding: 0.5in 0.55in 0.45in; background: var(--paper); margin: 0 auto 0.3in; position: relative; overflow: hidden; display: flex; flex-direction: column; }
+  @media print { html, body { background: var(--paper); } .page { margin: 0; break-after: page; } .page:last-child { break-after: auto; } }
+
+  .mono { font-family: 'JetBrains Mono', monospace; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; font-size: 6.8pt; color: var(--muted); }
+  .display { font-family: 'Space Grotesk', sans-serif; letter-spacing: -0.02em; }
+
+  .top { display: flex; justify-content: space-between; align-items: baseline; padding-bottom: 0.12in; border-bottom: 1.5pt solid var(--ink); }
+  .top__name { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 11pt; letter-spacing: 0.02em; text-transform: uppercase; }
+  .page-foot { margin-top: auto; display: flex; justify-content: space-between; padding-top: 0.1in; border-top: 0.75pt solid var(--rule); }
+
+  /* Page 1 */
+  .lede { margin-top: 0.32in; display: grid; grid-template-columns: 1fr 1.9in; gap: 0.35in; align-items: end; }
+  h1 { font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 25pt; line-height: 1.06; letter-spacing: -0.025em; }
+  .rate { border-left: 3pt solid var(--lime); padding-left: 0.12in; }
+  .rate__big { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20pt; line-height: 1; letter-spacing: -0.02em; }
+  .rate__small { margin-top: 0.05in; color: var(--muted); font-size: 7.8pt; }
+  .intro { margin-top: 0.2in; max-width: 5.6in; color: var(--muted); font-size: 9.4pt; line-height: 1.45; }
+
+  .gartner { margin-top: 0.28in; background: var(--obsidian); color: var(--on-dark); border-radius: 6pt; padding: 0.26in 0.3in; display: grid; grid-template-columns: 1.85in 1fr; gap: 0.28in; align-items: center; }
+  .gartner__num { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 66pt; line-height: 0.85; color: var(--lime); letter-spacing: -0.04em; }
+  .gartner__claim { font-family: 'Space Grotesk', sans-serif; font-weight: 500; font-size: 12.5pt; line-height: 1.25; }
+  .bar { display: flex; gap: 2pt; margin-top: 0.14in; height: 0.2in; }
+  .bar span { display: flex; align-items: center; padding: 0 6pt; font-family: 'JetBrains Mono', monospace; font-size: 6.6pt; font-weight: 600; letter-spacing: 0.04em; border-radius: 2pt; }
+  .bar .lose { flex: 70; background: var(--lime); color: var(--obsidian); }
+  .bar .keep { flex: 30; background: var(--bar-gray); color: var(--on-dark); }
+  .gartner__src { margin-top: 0.1in; color: var(--on-dark-2); font-size: 7pt; }
+  .gartner__answer { margin-top: 0.08in; color: var(--on-dark); font-size: 8.6pt; }
+
+  .sec-head { margin-top: 0.3in; display: flex; align-items: baseline; gap: 0.12in; }
+  .sec-head h2 { font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 13pt; letter-spacing: -0.01em; }
+  .sec-head .mono { flex: 1; text-align: right; }
+
+  .problems { margin-top: 0.12in; display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.14in; }
+  .problem { border-top: 1.5pt solid var(--ink); padding-top: 0.08in; }
+  .problem h3 { margin-top: 0.04in; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 9.6pt; line-height: 1.2; }
+  .problem p { margin-top: 0.05in; color: var(--muted); font-size: 7.8pt; }
+
+  .results { margin-top: 0.12in; display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.14in; }
+  .result { background: var(--tint); border-radius: 5pt; padding: 0.14in 0.16in 0.16in; }
+  .result__num { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 26pt; line-height: 1; letter-spacing: -0.03em; }
+  .result__num small { font-size: 10pt; font-weight: 600; letter-spacing: 0; }
+  .result h3 { margin-top: 0.07in; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 9.4pt; line-height: 1.22; }
+  .result p { margin-top: 0.05in; color: var(--muted); font-size: 7.6pt; }
+  .note { margin-top: 0.08in; color: var(--muted); font-size: 7.4pt; }
+
+  /* Page 2 */
+
+  .lower { margin-top: 0.16in; display: grid; grid-template-columns: 1fr 2.85in; gap: 0.22in; }
+  .steps { margin-top: 0.1in; display: grid; gap: 0.08in; }
+  .step { display: grid; grid-template-columns: 0.32in 1fr; align-items: baseline; }
+  .step__n { font-family: 'JetBrains Mono', monospace; font-weight: 600; font-size: 8pt; }
+  .step h3 { font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 9.4pt; }
+  .step p { color: var(--muted); font-size: 7.7pt; }
+  .own { margin-top: 0.12in; font-size: 7.9pt; color: var(--ink); border-left: 3pt solid var(--lime); padding-left: 0.1in; }
+  .oss { margin-top: 0.12in; color: var(--muted); font-size: 7.5pt; }
+  .oss a { color: var(--ink); text-decoration: underline; text-underline-offset: 1.5pt; }
+
+  .contact { background: var(--obsidian); color: var(--on-dark); border-radius: 6pt; padding: 0.22in 0.22in 0.2in; }
+  .contact .mono { color: var(--on-dark-2); }
+  .contact h2 { margin-top: 0.06in; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 12.5pt; line-height: 1.15; }
+  .contact p { margin-top: 0.06in; color: var(--on-dark-2); font-size: 7.8pt; }
+  .contact ul { margin-top: 0.12in; list-style: none; display: grid; gap: 0.06in; }
+  .contact li { display: grid; grid-template-columns: 0.66in 1fr; font-size: 7.8pt; align-items: baseline; }
+  .contact li span { font-family: 'JetBrains Mono', monospace; font-size: 6.4pt; letter-spacing: 0.06em; color: var(--on-dark-2); text-transform: uppercase; }
+  .contact a { color: var(--lime); }
+
+  .pkg-intro { margin-top: 0.06in; color: var(--muted); font-size: 8pt; max-width: 6.4in; }
+  .pkgs { margin-top: 0.12in; display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.12in; }
+  .pkg { border: 0.75pt solid var(--rule); border-radius: 5pt; padding: 0.13in 0.14in 0.12in; display: flex; flex-direction: column; }
+  .pkg--lead { border: 1.5pt solid var(--ink); }
+  .pkg__top { display: flex; flex-wrap: wrap; gap: 4pt; align-items: center; }
+  .pkg__step { font-family: 'JetBrains Mono', monospace; font-size: 6.6pt; font-weight: 600; letter-spacing: 0.06em; padding: 1.5pt 5pt; border: 0.75pt solid var(--ink); border-radius: 2pt; }
+  .pkg__flag { font-family: 'JetBrains Mono', monospace; font-size: 5.6pt; font-weight: 600; letter-spacing: 0.05em; padding: 2pt 4pt; background: var(--lime); border-radius: 2pt; }
+  .pkg h3 { margin-top: 0.08in; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 11.5pt; line-height: 1.15; }
+  .pkg__for { margin-top: 0.04in; color: var(--muted); font-size: 7.4pt; line-height: 1.35; min-height: 2.7em; }
+  .pkg__price { margin-top: 0.08in; padding-top: 0.08in; border-top: 0.75pt solid var(--rule); display: flex; flex-wrap: wrap; align-items: baseline; gap: 2pt 5pt; }
+  .pkg__amount { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 17pt; letter-spacing: -0.02em; line-height: 1; }
+  .pkg__unit { font-family: 'JetBrains Mono', monospace; font-size: 6.2pt; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+  .pkg__time { margin-top: 0.05in; font-family: 'JetBrains Mono', monospace; font-size: 6.6pt; font-weight: 600; letter-spacing: 0.03em; color: var(--ink); background: var(--lime); align-self: flex-start; padding: 1.5pt 4pt; border-radius: 2pt; }
+  .pkg__note { margin-top: 0.04in; color: var(--muted); font-size: 7pt; line-height: 1.35; }
+  .pkg__label { margin-top: 0.08in; font-family: 'JetBrains Mono', monospace; font-size: 6pt; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+  .pkg ul { margin-top: 0.03in; list-style: none; font-size: 7.2pt; line-height: 1.33; }
+  .pkg li { padding-left: 8pt; position: relative; margin-top: 1.6pt; }
+  .pkg li::before { content: ''; position: absolute; left: 0; top: 3.6pt; width: 3.5pt; height: 3.5pt; background: var(--ink); }
+  .extras { margin-top: 0.12in; display: grid; grid-template-columns: 1fr 1fr; gap: 0.12in; }
+  .extra { display: flex; justify-content: space-between; align-items: center; gap: 0.12in; background: var(--tint); border-radius: 5pt; padding: 0.1in 0.14in; }
+  .extra h3 { font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 9.2pt; }
+  .extra p { margin-top: 0.02in; color: var(--muted); font-size: 7pt; line-height: 1.33; }
+  .extra__price { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 12pt; white-space: nowrap; }
+</style>
+</head>
+<body>
+
+<section class="page">
+  <header class="top">
+    <span class="top__name">Aldemar Hernández</span>
+    <span class="mono">Independent AI agent consulting · <a href="https://aldemarhdez.github.io/">aldemarhdez.github.io</a></span>
+  </header>
+
+  <div class="lede">
+    <h1>I take over, fix and run AI agents in production for engineering teams in the US and Europe.</h1>
+    <div class="rate">
+      <div class="rate__big">US$150/h</div>
+      <div class="rate__small">No minimum. Start with a 3-day agent check for US$750 · remote from Madrid (CET), US &amp; EU hours</div>
+    </div>
+  </div>
+  <p class="intro">I spent ten years responsible for industrial equipment that fails expensively. I bring the same habit to AI agents: find how they fail, then put a deterministic check in front of it.</p>
+
+  <div class="gartner">
+    <div class="gartner__num">70%</div>
+    <div>
+      <p class="gartner__claim">of enterprises will abandon the agentic AI their vendor's forward-deployed engineers built for them, by 2028.</p>
+      <div class="bar" role="img" aria-label="70% abandon, 30% keep"><span class="lose">ABANDON 70%</span><span class="keep">KEEP 30%</span></div>
+      <p class="gartner__src">Gartner, Inc. press release, September 29, 2026.</p>
+      <p class="gartner__answer">If a vendor built your agents, I audit what they left, cut what it costs to run and hand it to your own engineers with tests, decision records and a rehearsed exit plan.</p>
+    </div>
+  </div>
+
+  <div class="sec-head"><h2>Teams call me when</h2><span class="mono">01 / Problems I fix</span></div>
+  <div class="problems">
+    <div class="problem"><span class="mono">Vendor lock-in</span><h3>Nobody here can change it</h3><p>A vendor team built your agents and moved on. I document them, add tests and hand them to your engineers with an exit plan.</p></div>
+    <div class="problem"><span class="mono">Cost</span><h3>The bill keeps growing</h3><p>Token spend grows faster than usage. On my last engagement I cut it about 4× across 100M+ tokens a month while keeping task success.</p></div>
+    <div class="problem"><span class="mono">Control</span><h3>Actions nobody approved</h3><p>Agents that write to production get a validated plan, a pre-execution check and an audit record for every action.</p></div>
+    <div class="problem"><span class="mono">Compliance</span><h3>Auditors ask for evidence</h3><p>For regulated operations I map agent behaviour to EU AI Act evidence, with acceptance criteria that do not depend on the model.</p></div>
+  </div>
+
+  <div class="sec-head"><h2>Results</h2><span class="mono">02 / Production systems I designed and led</span></div>
+  <div class="results">
+    <div class="result"><div class="result__num">4× <small>lower</small></div><h3>Token spend on an aviation agent platform</h3><p>Across 100M+ tokens a month, with the EU AI Act evidence architecture for a regulated airline-operations product.</p></div>
+    <div class="result"><div class="result__num">75%</div><h3>Downtime-forecast reliability on a factory floor</h3><p>A multi-agent assistant that answers plant teams from live Kafka and Trino data, with evals on every release.</p></div>
+    <div class="result"><div class="result__num">~20 <small>people</small></div><h3>An AI practice running 6 projects at once</h3><p>I led the team and designed the Kubeflow platform it shipped on: event-driven services, vector search, computer vision.</p></div>
+  </div>
+  <p class="note">Names and references on request.</p>
+
+  <footer class="page-foot"><span class="mono">aldemarhernandezg@gmail.com</span><span class="mono">1 / 2</span></footer>
+</section>
+
+<section class="page">
+  <header class="top">
+    <span class="top__name">Aldemar Hernández</span>
+    <span class="mono"><a href="https://aldemarhdez.github.io/">aldemarhdez.github.io</a></span>
+  </header>
+
+  <div class="sec-head" style="margin-top:0.16in"><h2>Start small, move fast</h2><span class="mono">03 / Prices</span></div>
+  <p class="pkg-intro">Prices in US dollars and no big contract to start: a 3-day check for US$750, then hands-on hours with no minimum. You own the code from day one.</p>
+  <div class="pkgs">
+    <div class="pkg">
+      <div class="pkg__top"><span class="pkg__step">01 · START HERE</span></div>
+      <h3>72-hour agent check</h3>
+      <p class="pkg__for">For teams with agents in production that cost too much, fail in ways nobody can explain, or were built by a vendor.</p>
+      <div class="pkg__price"><span class="pkg__amount">US$750</span><span class="pkg__unit">fixed price</span></div>
+      <p class="pkg__time">Delivered in 3 business days</p>
+      <p class="pkg__note">If it doesn't give you at least one change worth more than US$750, I refund it. Credited in full to your first hours.</p>
+      <span class="pkg__label">What you get</span>
+      <ul><li>Cost per task and where the model spend goes, from your logs or billing export</li><li>The 5 biggest risks, ranked: failure modes, actions nobody approved, vendor lock-in</li><li>3 quick wins with their estimated monthly savings, ready to implement</li><li>A 30-minute readout with your team</li><li>Read-only access is enough, under NDA</li></ul>
+    </div>
+    <div class="pkg pkg--lead">
+      <div class="pkg__top"><span class="pkg__step">02 · HANDS-ON</span><span class="pkg__flag">NO MINIMUM · START IN 48 H</span></div>
+      <h3>Hands-on hours</h3>
+      <p class="pkg__for">To fix what the check found, or anything else in your agents, without a big contract.</p>
+      <div class="pkg__price"><span class="pkg__amount">US$150</span><span class="pkg__unit">per hour</span></div>
+      <p class="pkg__time">Starts within 48 hours · billed weekly</p>
+      <p class="pkg__note">I quote the hours before each piece of work and the quote is a cap: if it takes longer, the extra hours are on me.</p>
+      <span class="pkg__label">Typical work and turnaround</span>
+      <ul><li>Evals in CI that block regressions on one agent · usually 2–3 days</li><li>Cheaper models and caching behind a quality gate · usually 1 week</li><li>Policy checks and an audit trail for actions that write to production · 1–2 weeks</li><li>Handover pack: tests, decision records and a runbook · 3–5 days</li><li>Delivered as pull requests in your repo, with a short daily update</li></ul>
+    </div>
+    <div class="pkg">
+      <div class="pkg__top"><span class="pkg__step">03 · ONGOING</span></div>
+      <h3>Monthly hours</h3>
+      <p class="pkg__for">For teams that want a senior AI engineer on call without a full-time hire.</p>
+      <div class="pkg__price"><span class="pkg__amount">US$2,700</span><span class="pkg__unit">per month</span></div>
+      <p class="pkg__time">20 hours a month · month to month</p>
+      <p class="pkg__note">US$135 an hour instead of 150. Unused hours roll over to the next month.</p>
+      <span class="pkg__label">What you get</span>
+      <ul><li>Architecture decisions and API contracts written down before code</li><li>Review of agent changes before they reach production</li><li>A monthly report on agent cost and reliability</li><li>Same-business-day replies in US or EU hours</li><li>Cancel any month, no notice period</li></ul>
+    </div>
+  </div>
+  <div class="extras">
+    <div class="extra"><div><h3>Free with your first 10 hours</h3><p>I set up a2dlc, my open-source verification gates, on one of your repositories, so agent-written changes are checked before they merge.</p></div><span class="extra__price">FREE</span></div>
+    <div class="extra"><div><h3>Claude Code workshop · 1 day</h3><p>One remote day on your own repository for up to 12 engineers: hooks, skills, subagents, MCP and verification gates for agent-written code.</p></div><span class="extra__price">US$3,000</span></div>
+  </div>
+
+  <div class="lower">
+    <div>
+      <div class="sec-head" style="margin-top:0"><h2>How we work</h2><span class="mono">04 / Process</span></div>
+      <div class="steps">
+        <div class="step"><span class="step__n">01</span><div><h3>Technical diagnostic</h3><p>A free 30-minute call to map failure modes, constraints and measurable success criteria.</p></div></div>
+        <div class="step"><span class="step__n">02</span><div><h3>ADR &amp; contract blueprint</h3><p>Written architecture decisions, signed API contracts, and explicit risk and cost boundaries.</p></div></div>
+        <div class="step"><span class="step__n">03</span><div><h3>Gated production delivery</h3><p>Sandboxed builds, automated evals in CI/CD, and a clean handover to your engineers.</p></div></div>
+      </div>
+      <p class="own">No agency layers, no junior handoffs. The IP is yours from day one, your engineers learn to evolve the system, and every engagement includes a written exit plan.</p>
+      <p class="oss">Open source: <a href="https://github.com/falsable/a2dlc">a2dlc</a> verifies each step an AI coding agent takes before its work is accepted; <a href="https://github.com/falsable/compiled-policies">compiled-policies</a> turns business rules into executable contracts the agents must pass.</p>
+    </div>
+    <div class="contact">
+      <span class="mono">05 / Book a call</span>
+      <h2>Tell me what you are shipping and where it fails or costs too much.</h2>
+      <p>The first 30-minute call is free. Taking new clients, remote, US &amp; EU hours.</p>
+      <ul>
+        <li><span>Email</span><a href="mailto:aldemarhernandezg@gmail.com">aldemarhernandezg@gmail.com</a></li>
+        <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/aldemar-hern%C3%A1ndez">linkedin.com/in/aldemar-hernández</a></li>
+        <li><span>WhatsApp</span><a href="https://wa.me/34624336854">+34 624 336 854</a></li>
+        <li><span>Web</span><a href="https://aldemarhdez.github.io/#contact">aldemarhdez.github.io</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <footer class="page-foot"><span class="mono">Aldemar Hernández · independent AI agent consulting</span><span class="mono">2 / 2</span></footer>
+</section>
+
+</body>
+</html>
